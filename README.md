@@ -20,7 +20,7 @@ mean ± SD over the 3 seeds. Raw outputs are in [`results/`](results/).
 | --- | --- | --- | --- |
 | Baseline | 0, 1, 2 | 0.9503 ± 0.0018 | 0.5942 ± 0.0038 |
 | Tuned post-processing | 0, 1, 2 | 0.9503 ± 0.0018 | 0.5942 ± 0.0038 |
-| Experiment 1 (`mosaic: 0.0`, pre-registered, pending sign-off) | 0, 1, 2 | | |
+| Experiment 1 (`mosaic: 0.0`, pre-registered, signed off) | 0, 1, 2 | | |
 
 *Tuned post-processing* = the same baseline weights evaluated with the NMS IoU locked on the validation
 set (`configs/postprocess.yaml`); mAP is computed over all confidences (0.001), and precision/recall at the
