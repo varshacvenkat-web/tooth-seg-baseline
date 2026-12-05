@@ -105,6 +105,7 @@ def main():
         print(f"dropped {len(dropped)} leaked copies:", ", ".join(f"{d['split']}/{d['image']}" for d in dropped))
 
     missing = resized = 0
+    unreadable = []
     for split, files in splits.items():
         (out / "images" / split).mkdir(parents=True, exist_ok=True)
         (out / "labels" / split).mkdir(parents=True, exist_ok=True)
@@ -113,9 +114,12 @@ def main():
             if mp is None:
                 missing += 1
                 continue
-            img = cv2.imread(str(p))
+            img, mask = cv2.imread(str(p)), cv2.imread(str(mp))
+            if img is None or mask is None:
+                unreadable.append(p.name)   # corrupted file: reported by src/dataset_qa.py, skipped here
+                continue
             h, w = img.shape[:2]
-            mask = cv2.imread(str(mp))[..., 0]
+            mask = mask[..., 0]
             if mask.shape != (h, w):
                 # nearest neighbor: copies the closest pixel, so tooth IDs never blend
                 mask = cv2.resize(mask, (w, h), interpolation=cv2.INTER_NEAREST)
@@ -133,7 +137,8 @@ def main():
     yaml = f"path: {out.resolve()}\ntrain: images/train\nval: images/val\ntest: images/test\nnames:\n"
     yaml += "".join(f"  {i}: '{nm}'\n" for i, nm in enumerate(names))
     (out / "data.yaml").write_text(yaml)
-    print({k: len(v) for k, v in splits.items()}, "| missing masks:", missing, "| resized:", resized)
+    print({k: len(v) for k, v in splits.items()}, "| missing masks:", missing, "| resized:", resized,
+          "| unreadable (skipped):", len(unreadable), unreadable[:5])
 
 
 if __name__ == "__main__":

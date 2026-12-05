@@ -2,6 +2,10 @@
 # One command reproduces everything:   bash reproduce.sh
 # Or run stages:                        bash reproduce.sh data baseline analyze demo tests
 #                                       bash reproduce.sh exp1        (after experiments/exp1.yaml is signed off)
+#   Dataset QA (no GPU):                bash reproduce.sh qa
+#   Model improvement:                  bash reproduce.sh improve quality unseen robust
+#     (improve trains improved_s<seed> from experiments/improve.yaml; quality / unseen / robust
+#      compare it with the baseline, or report the baseline alone if it is not trained yet)
 # Quick CPU check on fake data:         SMOKE=1 bash reproduce.sh
 #
 # Settings (environment variables):
@@ -9,6 +13,7 @@
 #   RUNS_DIR=runs      where trained runs live (point at Google Drive in Colab to keep them)
 #   DATA_DIR=data      dataset folder
 #   DEMO_IMAGES=       optional folder of new X-rays for the predict.py demo
+#   EXTRA_IMAGES=      optional folder of outside radiographs (no labels) for the unseen stage
 #   KAGGLE_API_TOKEN   needed only if the dataset has not been downloaded yet
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -33,7 +38,8 @@ if [[ "${SMOKE:-0}" == "1" ]]; then
 fi
 
 STAGES=("$@")
-[[ ${#STAGES[@]} -eq 0 ]] && STAGES=(data baseline analyze demo tests exp1)
+[[ ${#STAGES[@]} -eq 0 ]] && STAGES=(data qa baseline analyze demo improve quality unseen robust tests exp1)
+RES_I="$RES/improvement"
 
 weights() { for s in $SEEDS; do echo "$RUNS_DIR/$1_s$s/weights/best.pt"; done; }
 group_runs() { for s in $SEEDS; do echo "$2=$RUNS_DIR/$1_s$s/weights/best.pt"; done; }
@@ -92,6 +98,61 @@ stage_demo() {
   first=$(weights baseline | head -1)
   python src/demo.py --weights "$first" --data-root "$YOLO_DIR" --out "$RES/demo" \
     --failures-csv "$RES/failures/failures_worst20.csv" ${DEMO_IMAGES:+--images "$DEMO_IMAGES"}
+}
+
+stage_qa() {
+  # dataset validation on the raw export (and the converted YOLO copy, if built)
+  if [[ "${SMOKE:-0}" == "1" ]]; then
+    QA_SRC="$DATA_DIR/fake_kaggle_qa"   # separate copy with planted defects: never trained on
+    [[ -d "$QA_SRC" ]] || python scripts/make_fake_kaggle.py "$QA_SRC" 40 defects
+  else
+    QA_SRC="$RAW"
+    if [[ ! -d "$QA_SRC" ]]; then stage_data; fi
+  fi
+  YQ=(); [[ -f "$DATA" ]] && YQ=(--yolo "$YOLO_DIR")
+  python src/dataset_qa.py --src "$QA_SRC" "${YQ[@]}" --out "$RES/qa"
+}
+
+improved_trained() { [[ -f "$RUNS_DIR/improved_s${SEEDS%% *}/weights/best.pt" ]]; }
+# baseline=... and, once trained, improved=... for every seed
+both_groups() { group_runs baseline baseline; if improved_trained; then group_runs improved improved; fi; }
+
+stage_improve() {
+  if [[ "${SMOKE:-0}" == "1" ]]; then CHANGES="mosaic=0.0 imgsz=384"; else CHANGES=$(python - <<'EOF'
+import sys, yaml
+e = yaml.safe_load(open("experiments/improve.yaml"))
+ch = e.get("changes") or {}
+if not 1 <= len(ch) <= 2:
+    sys.exit(f"experiments/improve.yaml: 1 or 2 changes expected, got {ch}")
+print(" ".join(f"{k}={v}" for k, v in ch.items()))
+EOF
+); fi
+  echo "Improved model = baseline + $CHANGES"
+  for s in $SEEDS; do
+    python src/train.py --data "$DATA" --seed "$s" --name "improved_s$s" --set $CHANGES
+  done
+  mkdir -p "$RES_I"
+  python src/evaluate.py --data "$DATA" --split test --out "$RES_I/improved_test.csv" --runs $(group_runs improved improved)
+  [[ -f "$RES/baseline_test.csv" ]] || python src/evaluate.py --data "$DATA" --split test --out "$RES/baseline_test.csv" \
+    --runs $(group_runs baseline baseline)
+  python src/compare.py --baseline "$RES/baseline_test.csv" --out "$RES_I/comparison.md" \
+    --other "Improved ($CHANGES)=$RES_I/improved_test.csv"
+  python src/analyze.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES_I/analysis_improved" --runs $(weights improved)
+  python src/failures.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES_I/failures_improved" --runs $(weights improved)
+}
+
+stage_quality() {
+  python src/segquality.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES_I/quality" --runs $(both_groups)
+}
+
+stage_unseen() {
+  python src/unseen.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES_I/unseen" \
+    --splits "$YOLO_DIR/splits.json" --runs $(both_groups) ${EXTRA_IMAGES:+--extra "$EXTRA_IMAGES"}
+}
+
+stage_robust() {
+  python src/degrade.py --data "$DATA" --data-root "$YOLO_DIR" --work "$DATA_DIR/degraded" \
+    --out "$RES_I/robustness" --runs $(both_groups)
 }
 
 stage_tests() {

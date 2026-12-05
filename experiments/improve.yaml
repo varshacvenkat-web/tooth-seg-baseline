@@ -1,0 +1,13 @@
+# The improved model: up to two targeted changes on top of the locked Week 4 baseline.
+# Everything else (split, seeds, epochs, optimiser, evaluation, locked conf/NMS) stays identical.
+# Rationale and the three weaknesses they target: experiments/IMPROVEMENT_PLAN.md
+#
+# reproduce.sh trains improved_s<seed> with these changes (bash reproduce.sh improve) and refuses
+# more than two. On a T4, imgsz 1024 takes about 45 min per seed. If it runs out of GPU memory,
+# add  batch: 8  (Ultralytics accumulates gradients up to a nominal batch of 64 either way, so the
+# optimiser step is unchanged) and say so in the write-up.
+name: improved
+changes:
+  mosaic: 0.0      # weakness 1: off-by-one tooth numbering (full-arch context in every training image)
+  imgsz: 1024      # weaknesses 2 and 3: missed teeth and imprecise outlines (1.6x more pixels per tooth)
+seeds: [0, 1, 2]

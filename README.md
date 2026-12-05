@@ -2,11 +2,13 @@
 
 YOLO11s-seg finds every tooth in a panoramic X-ray, draws its mask and labels it with its
 universal tooth number (1–32). This repo covers the baseline, its seed variance, a post-processing
-sweep, per-class / per-image / failure analysis, one pre-registered experiment, robustness checks
-and a validated `predict.py`.
+sweep, per-class / per-image / failure analysis, one pre-registered experiment, robustness checks,
+a validated `predict.py`, a targeted [model improvement](#model-improvement) with segmentation-quality,
+unseen-image and robustness comparisons, and a [dataset QA pipeline](#dataset-qa) for the annotations.
 
 **Data:** [Teeth Segmentation on Dental X-ray Images](https://www.kaggle.com/datasets/humansintheloop/teeth-segmentation-on-dental-x-ray-images)
-(Kaggle, CC0): 598 images, split 70/15/15 → 418 train / 89 val / 91 test (seed 42; exact lists in `splits.json`).
+(Kaggle, CC0): 598 images, split 70/15/15 → 418 train / 89 val / 91 test (seed 42), then 3 test images removed as
+re-exports of train/val scans → **418 / 89 / 88** (exact lists in `splits.json`).
 
 ## Results
 
@@ -78,6 +80,53 @@ handled with a warning or a clear error. 33 unit tests pass (`results/pytest.txt
 
 ![predict.py on 10 unseen test images](results/demo/demo_contact_sheet.jpg)
 
+## Model improvement
+
+Targets the three biggest Week 4 weaknesses (details and evidence: [`experiments/IMPROVEMENT_PLAN.md`](experiments/IMPROVEMENT_PLAN.md)):
+
+| Weakness (Week 4, 88-image test set) | Change in [`experiments/improve.yaml`](experiments/improve.yaml) |
+| --- | --- |
+| Off-by-one tooth numbering: 123 teeth, the largest failure type (+0.017 mAP@50:95 if fixed) | `mosaic: 0.0`: every training image shows the full arch to count along |
+| Missed teeth: 54 teeth; recall 0.903 < precision 0.919 | `imgsz: 1024`: 1.6× more pixels per tooth side |
+| Imprecise outlines: AP 0.950 at IoU 0.5 → 0.185 at 0.85; incisors worst (AP@85 0.090) | (same) |
+
+The improved model is trained with 3 seeds on the identical split and evaluated with the identical
+settings as the baseline. Run `improvement_colab.ipynb` (or `bash reproduce.sh improve quality unseen robust`):
+
+| Stage | What it reports | Output |
+| --- | --- | --- |
+| improve | Mask mAP@50, mAP@50:95, precision, recall vs baseline, paired by seed (per-seed deltas, paired t, Wilcoxon, Cohen's d_z); AP by tooth type, P/R at the locked confidence and failure taxonomy for the improved model | `results/improvement/comparison.md`, `analysis_improved/`, `failures_improved/` |
+| quality | Per tooth: detection rate, crown IoU, root IoU, boundary IoU, merged neighbours, missed / wrong-number / poor-boundary rates, by tooth type; what improved and what remains; 10 ground-truth vs baseline vs improved comparisons | `results/improvement/quality/` |
+| unseen | 20 held-out test images chosen *before* any model runs from pixels and ground truth only (crowns/implants, overlapping teeth, low quality), checked against `splits.json`; mAP, P, R, F1, per-image IoU vs the validation split, per tag; optional outside radiographs (`EXTRA_IMAGES`) | `results/improvement/unseen/` |
+| robust | Blur, noise, contrast, resolution 50% / 25%, clipped right 20% / bottom 15%; empty-prediction rate and overlapping-mask pixels; baseline vs improved | `results/improvement/robustness/` |
+
+Results: _filled in after the Colab run._
+
+## Dataset QA
+
+`bash reproduce.sh qa` (or `week7_qa_colab.ipynb`, CPU is enough) checks every radiograph and
+annotation in the Kaggle export and the converted YOLO labels, then writes a report, overlays and
+review files to `results/qa/`. The 27 rules, their severities and thresholds are documented in
+[`docs/ANNOTATION_QA.md`](docs/ANNOTATION_QA.md):
+
+- **Dataset validation:** corrupted images, missing annotations, orphan annotations, duplicate entries
+  (byte-identical files and contrast-altered re-exports of the same scan), image size vs annotation/mask size.
+- **Format:** JSON structure, class names, geometry types, YOLO label lines (class ids, coordinate count and range).
+- **Annotation quality:** invalid (self-intersecting) polygons, vertices outside the image, incomplete
+  outlines, repeated tooth numbers, duplicated masks, overlapping teeth, unusually small / large / irregular
+  masks per tooth type, machine mask vs polygon disagreement.
+- **Labelling consistency:** upper/lower jaw and left-right order of the tooth numbers along each arch.
+- **Report** (`qa_report.md`, `qa_summary.json`): images reviewed, valid and invalid annotations, images
+  flagged for manual review, most common findings, distribution of annotations by tooth category and number.
+- **Visual inspection and manual review:** overlays of every flagged image (problem teeth in red) and a
+  sample of valid ones, contact sheets, `review.csv` with decision columns, and `review.html` to record a
+  decision per image and export it as CSV.
+
+`tests/test_qa.py` tests each rule and checks that one planted defect per rule family in a fake dataset
+(`scripts/make_fake_kaggle.py OUT 40 defects`) is found and that the clean fake dataset has no errors.
+
+Results: _filled in after the Colab run._
+
 ## Setup
 
 ```bash
@@ -86,7 +135,9 @@ pip install -r requirements.txt          # plus a CUDA build of torch for traini
 export KAGGLE_API_TOKEN=...              # only needed to download the dataset
 ```
 
-In Colab, open `week4_colab.ipynb` instead: it does all of this and keeps runs on Google Drive.
+In Colab, open a notebook instead: it does all of this and keeps runs on Google Drive.
+`week4_colab.ipynb` (baseline, analysis, Experiment 1), `improvement_colab.ipynb` (model improvement),
+`week7_qa_colab.ipynb` (dataset QA).
 
 ## Reproduce everything (one command)
 
@@ -102,13 +153,17 @@ bash reproduce.sh
 | demo | `bash reproduce.sh demo` | `predict.py` on 10 unseen images + edge cases | `results/demo/` |
 | tests | `bash reproduce.sh tests` | pytest | `results/pytest.txt` |
 | exp1 | `bash reproduce.sh exp1` | Pre-registered experiment (needs `experiments/exp1.yaml` signed off), paired comparison | `results/comparison.md` |
+| qa | `bash reproduce.sh qa` | Dataset and annotation validation, report, overlays, review files | `results/qa/` |
+| improve | `bash reproduce.sh improve` | Train the improved model (3 seeds, `experiments/improve.yaml`); compare with baseline | `results/improvement/` |
+| quality / unseen / robust | `bash reproduce.sh quality unseen robust` | Segmentation quality, 20 unseen images vs val, stress test; baseline vs improved | `results/improvement/quality/`, `unseen/`, `robustness/` |
 
 Finished training runs are skipped on rerun. Options: `SEEDS="0 1 2 3 4"`, `RUNS_DIR=/path/to/runs`,
-`DEMO_IMAGES=/path/to/new/xrays`. `SMOKE=1 bash reproduce.sh` runs the whole pipeline on a small fake
+`DEMO_IMAGES=/path/to/new/xrays`, `EXTRA_IMAGES=/path/to/outside/xrays` (unseen stage). `SMOKE=1 bash reproduce.sh` runs the whole pipeline on a small fake
 dataset on a CPU in a few minutes, to check the code before spending GPU time.
 
 **Expected runtime** on a Colab T4: ~18 min per baseline seed at 640 px; the sweep, analysis and
-degradation stages ~20–30 min together; an `imgsz=1024` experiment ~45 min per seed.
+degradation stages ~20–30 min together; an `imgsz=1024` model ~45 min per seed; quality + unseen + robust
+~45 min for baseline and improved together; dataset QA a few minutes on a CPU.
 
 ## Use the model
 
@@ -141,7 +196,7 @@ default 0.05% of the image); invalid polygons (repaired with shapely or dropped;
 ## Repository layout
 
 ```
-reproduce.sh              one command: data → baseline → analysis → demo → tests → exp1
+reproduce.sh              one command: data → qa → baseline → analysis → demo → improvement → tests → exp1
 predict.py                inference → JSON + label PNG + binary masks + overlay
 src/common.py             settings and preprocessing shared by training, evaluation and predict.py
 src/convert.py            Kaggle masks → YOLO polygons, split, splits.json
@@ -152,11 +207,16 @@ src/imgeval.py            per-image, per-tooth matching and failure categories
 src/analyze.py            AP by tooth type and IoU threshold, per-image IoU, precision/recall
 src/failures.py           20-worst taxonomy, visual catalog, mAP impact estimate
 src/compare.py            paired t-test, Wilcoxon, effect size, per-seed deltas
-src/degrade.py            blur / noise / contrast stress test
+src/degrade.py            blur / noise / contrast / resolution / clipping stress test, empty and overlapping masks
+src/segquality.py         crown / root / boundary IoU, merged teeth, GT vs prediction comparisons
+src/unseen.py             20 held-out challenging images (chosen without the model) vs validation
+src/dataset_qa.py         dataset QA: validation, report, overlays, review.csv / review.html
+src/qa_rules.py           the QA rules (one small function each); documented in docs/ANNOTATION_QA.md
 src/check_integrity.py    split leakage check and baseline config audit
 src/demo.py               predict.py on 10 unseen images + edge cases
-experiments/              exp1.yaml (pre-registration) and how to fill it in
-tests/                    pytest: preprocessing parity, un-padding, predict.py edge cases
+experiments/              exp1.yaml (pre-registration), improve.yaml + IMPROVEMENT_PLAN.md (model improvement)
+docs/ANNOTATION_QA.md     annotation validation rules and thresholds
+tests/                    pytest: preprocessing parity, predict.py edge cases, QA rules, improvement helpers
 ```
 
 ## Known limitations
@@ -167,3 +227,9 @@ tests/                    pytest: preprocessing parity, un-padding, predict.py e
 - 3 seeds give a rough noise estimate; the Wilcoxon test cannot reach p < 0.05 with fewer than 6 seeds.
 - Metal and field-of-view failure flags are image heuristics, checked by eye in the gallery.
 - The dataset metadata lists a 33rd class, `13(polygon)`, with no instances; it does not affect mAP.
+- Crown vs root quality uses a geometric proxy (the occlusal 40% of each true tooth's height), not
+  anatomical labels; the cemento-enamel junction is not annotated.
+- The 20 "unseen" images are held-out test images from the same dataset; truly external radiographs can
+  be added with `EXTRA_IMAGES`, but without labels they get no accuracy numbers.
+- Dataset QA thresholds (size/shape robust z, overlap share, order tolerance) flag candidates for review;
+  a flag is not proof of an annotation error.

@@ -20,7 +20,8 @@ import statistics as st
 import sys
 from pathlib import Path
 
-METRICS = [("mask_mAP50", "Mask mAP@50"), ("mask_mAP50_95", "Mask mAP@50:95")]
+METRICS = [("mask_mAP50", "Mask mAP@50"), ("mask_mAP50_95", "Mask mAP@50:95"),
+           ("mask_P", "Mask precision"), ("mask_R", "Mask recall")]
 
 
 def read(path):

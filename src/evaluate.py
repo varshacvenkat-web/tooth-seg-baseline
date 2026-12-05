@@ -72,7 +72,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    table = summary(rows)
+    table = summary(rows, ("mask_mAP50", "mask_mAP50_95", "mask_P", "mask_R"))
     out.with_suffix(".md").write_text(table + "\n")
     print("\n" + table)
 
