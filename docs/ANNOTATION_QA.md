@@ -53,13 +53,13 @@ Every flagged or invalid image goes to `review.csv` / `review.html` for a manual
 | `POLY_INVALID` | error | The polygon is not valid in shapely terms (self-intersection, bow-tie, ring crossing itself). |
 | `POLY_OUTSIDE` | error | A vertex lies more than 1 px outside the image. |
 | `POLY_INCOMPLETE` | warning | Outline looks incomplete: fewer than 8 vertices for a whole tooth, or one edge longer than 35% of the perimeter (a missing stretch of boundary closed by a straight chord). Polygons only; traced bitmaps are exempt. |
-| `TOOTH_REPEATED` | error | The same tooth number is annotated more than once in one image. |
+| `TOOTH_REPEATED` | warning | Two different objects in one image share a tooth number. In this dataset that is mostly **mixed dentition**: in children's scans a primary tooth and the permanent tooth developing under it are both labelled with the permanent tooth's universal number. Not invalid in itself, but the number no longer identifies one tooth, so it is flagged for review. |
 | `MASK_DUPLICATE` | error | Two objects are the same mask drawn twice (IoU ≥ 0.90). |
-| `MASK_OVERLAP` | warning | Two different teeth overlap by more than 5% of the smaller one. (Neighbouring teeth can overlap slightly in a panoramic projection, so this is a warning.) |
+| `MASK_OVERLAP` | warning | Two different teeth overlap by more than 25% of the smaller one. Neighbouring teeth overlap in a panoramic projection (up to ~17% for 90% of overlapping pairs in this dataset), so only larger overlaps are flagged. |
 | `SIZE_SMALL` / `SIZE_LARGE` | warning | Tooth area (as a share of the image) is unusual for its tooth type: robust z-score of log-area below −3.5 / above 3.5, computed per type (incisor, canine, premolar, molar, third molar) over the whole dataset. |
-| `SHAPE_IRREGULAR` | warning | Solidity (area ÷ convex-hull area) has robust z below −3.5 for its tooth type, or one tooth's annotation is split into several separate pieces. |
-| `MASK_POLY_DISAGREE` | warning | The export's machine mask and the polygon for the same tooth disagree (IoU < 0.8): one of the two was edited without the other. |
-| `TOO_MANY_TEETH` | error | More than 32 tooth objects in one image. |
+| `SHAPE_IRREGULAR` | warning | Solidity (area ÷ convex-hull area) below 0.80 **and** robust z below −3.5 for its tooth type, or one tooth's annotation is split into several separate pieces. (Both conditions: with tight distributions a z-score alone flags solidity 0.95.) |
+| `MASK_POLY_DISAGREE` | warning | The export's machine mask and the polygon for the same tooth disagree (IoU < 0.8), measured outside pixels where two polygons overlap (a label map can hold only one class per pixel): one of the two was edited without the other. |
+| `TOO_MANY_TEETH` | warning | More than 32 tooth objects in one image: mixed dentition (primary and permanent teeth) or extra annotations. |
 
 ## 4. Tooth labelling consistency
 
@@ -68,14 +68,23 @@ the upper jaw runs 1 → 16 from left to right, the lower jaw 17 → 32 from rig
 
 | Rule | Severity | Check |
 | --- | --- | --- |
-| `LABEL_JAW` | warning | An upper tooth (1–16) sits on the lower side of the line midway between the upper and lower teeth, or a lower tooth on the upper side. |
+| `LABEL_JAW` | warning | An upper tooth (1–16) sits below the opposing lower teeth directly beneath it (the two nearest within 1.5 tooth widths), or a lower tooth above the upper teeth over it. Compared locally because the occlusal plane curves upward towards the back molars in a panoramic image; a single global midline wrongly flags lower third molars. |
 | `LABEL_ORDER` | warning | Two consecutive annotated teeth in the same jaw are in the wrong left-right order by more than half a median tooth width: a likely swapped or off-by-one label. Teeth with repeated numbers are left out (already an error). |
 
 ## Thresholds
 
 All thresholds are constants at the top of `src/qa_rules.py` (`OUTSIDE_TOL_PX`, `FEW_POINTS`,
-`MAX_EDGE_FRAC`, `DUP_MASK_IOU`, `OVERLAP_FRAC`, `ROBUST_Z`, `ORDER_TOL`, `NEAR_DUP_IMAGE`,
+`MAX_EDGE_FRAC`, `DUP_MASK_IOU`, `OVERLAP_FRAC`, `ROBUST_Z`, `LOW_SOLIDITY`, `ORDER_TOL`, `NEAR_DUP_IMAGE`,
 `NEAR_DUP_STRIP`). Pairwise and shape checks run on masks rasterised with a 512 px long side.
+
+**Calibration on the real dataset.** The first run on the 598 Kaggle images flagged 562 images. Reading the
+findings showed four rules firing on normal anatomy rather than annotation problems, so they were
+recalibrated (this page describes the current versions): `LABEL_JAW` (a global midline flagged the
+upward-curving lower third molars 17/32 in 134 and 118 images), `SHAPE_IRREGULAR` (z-score alone flagged
+solidity 0.95), `MASK_OVERLAP` (5% flagged normal neighbour overlap in 453 images) and `MASK_POLY_DISAGREE`
+(disagreement was the label map's one-class-per-pixel limit in overlaps). `TOOTH_REPEATED` and
+`TOO_MANY_TEETH` became warnings after the overlays showed children's scans with primary and permanent
+teeth sharing numbers (e.g. 214.jpg).
 
 ## Outputs and manual review
 

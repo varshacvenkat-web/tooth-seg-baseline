@@ -100,7 +100,7 @@ def test_repeated_duplicate_and_overlapping_teeth():
     a = poly_obj(ellipse(100, 100), "8")
     b = poly_obj(ellipse(100, 100), "8")
     assert {"TOOTH_REPEATED", "MASK_DUPLICATE"} <= codes(R.pair_issues([a, b], masks_for([a, b]), "a"))
-    c = poly_obj(ellipse(130, 100), "9")     # overlaps 8 by a lot
+    c = poly_obj(ellipse(115, 100), "9")     # overlaps 8 by a lot
     assert "MASK_OVERLAP" in codes(R.pair_issues([a, c], masks_for([a, c]), "a"))
     d = poly_obj(ellipse(200, 100), "9")     # touches nothing
     assert R.pair_issues([a, d], masks_for([a, d]), "a") == []
@@ -129,6 +129,15 @@ def test_swapped_and_wrong_jaw_labels():
     assert "LABEL_ORDER" in codes(R.order_issues(arch(swap=(3, 12)), "a"))
     assert "LABEL_ORDER" in codes(R.order_issues(arch(swap=(20, 27)), "a"))
     assert "LABEL_JAW" in codes(R.order_issues(arch(upper_below=5), "a"))
+
+
+def test_curved_arch_is_not_a_jaw_error():
+    """Back molars curve upward in a panoramic: lower 17/32 can sit above the global midline."""
+    stats = arch()
+    for s in stats:
+        back = min(abs(s["cx"] - 30), abs(s["cx"] - 780))
+        s["cy"] -= max(0.0, 150 - back) * 0.9        # both jaws rise towards the ends
+    assert R.order_issues(stats, "a") == []
 
 
 def test_size_outliers_per_tooth_type():
@@ -185,7 +194,7 @@ def test_qa_finds_every_planted_defect(fake):
         got.setdefault(r["image"], set()).add(r["code"])
     missed = {img: code for img, code in planted.items() if code not in got.get(img, set())}
     assert not missed, f"planted defects not detected: {missed}"
-    assert s["images_invalid"] >= 8
+    assert s["images_invalid"] >= 7
     for f in ("qa_report.md", "qa_summary.json", "review.csv", "review.html", "gallery_flagged.jpg", "objects.csv"):
         assert (out / f).exists(), f
     review = list(csv.DictReader((out / "review.csv").open()))

@@ -64,7 +64,10 @@ missed teeth, +0.010 ± 0.001. Visual catalog: `results/failures/gallery_worst20
 
 **Robustness** ([`robustness.md`](results/robustness/robustness.md)), drop in mAP@50:95 vs clean:
 blur σ1.5 4%, blur σ3 20%, contrast 60% 1%, contrast 30% 4%, Gaussian noise σ10 78%, σ25 100%.
-The model tolerates blur and contrast changes but fails on noisy images.
+Resolution 50% 2%, 25% 13%; clipped right 20% −2%, bottom 15% 0% (outlines clipped to the visible part).
+The model tolerates blur, contrast, resolution loss and clipping but fails on noisy images: at noise σ10 it
+finds no tooth at all in 50% of images (100% at σ25). Before post-processing 2.5% of predicted-mask pixels
+are claimed by two teeth on clean images; `predict.py` gives each to the more confident tooth.
 
 **Data integrity** ([`integrity.md`](results/integrity.md)). No shared file names or byte-identical
 images across splits. An all-pairs comparison after contrast equalisation found 3 radiographs exported

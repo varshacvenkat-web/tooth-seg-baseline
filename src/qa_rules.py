@@ -24,8 +24,10 @@ MIN_POINTS = 3                # fewer vertices: not a polygon
 FEW_POINTS = 8                # fewer vertices than this on a whole tooth: crude or incomplete outline
 MAX_EDGE_FRAC = 0.35          # one edge longer than this share of the perimeter: a gap closed by a chord
 DUP_MASK_IOU = 0.90           # two objects this similar are the same mask drawn twice
-OVERLAP_FRAC = 0.05           # overlap above this share of the smaller tooth
+OVERLAP_FRAC = 0.25           # overlap above this share of the smaller tooth (neighbours overlap
+                              # up to ~17% in 90% of panoramic pairs, so smaller overlaps are normal)
 ROBUST_Z = 3.5                # |robust z| above this (per tooth type) is unusually small/large/irregular
+LOW_SOLIDITY = 0.80           # and solidity below this (1st percentile of the real dataset ~0.78)
 MAX_TEETH = 32
 ORDER_TOL = 0.5               # x-order inversions smaller than half a median tooth width are ignored
 NEAR_DUP_IMAGE, NEAR_DUP_STRIP = 0.90, 0.80   # same thresholds as check_integrity.py
@@ -49,15 +51,17 @@ RULES = {
     "POLY_OUTSIDE": ("error", "polygon has vertices outside the image"),
     "POLY_INCOMPLETE": ("warning", f"outline looks incomplete (< {FEW_POINTS} vertices, or one edge "
                                    f"> {MAX_EDGE_FRAC:.0%} of the perimeter)"),
-    "TOOTH_REPEATED": ("error", "the same tooth number is annotated more than once in one image"),
+    "TOOTH_REPEATED": ("warning", "two different teeth share one tooth number (typically a primary tooth and the "
+                                  "permanent tooth developing under it, in a child's scan)"),
     "MASK_DUPLICATE": ("error", f"two objects are the same mask (IoU >= {DUP_MASK_IOU})"),
     "MASK_OVERLAP": ("warning", f"two different teeth overlap by more than {OVERLAP_FRAC:.0%} of the smaller"),
     "SIZE_SMALL": ("warning", f"tooth area unusually small for its type (robust z < -{ROBUST_Z})"),
     "SIZE_LARGE": ("warning", f"tooth area unusually large for its type (robust z > {ROBUST_Z})"),
-    "SHAPE_IRREGULAR": ("warning", f"outline unusually irregular for its type (solidity robust z < -{ROBUST_Z}) "
-                                   "or split into several pieces"),
-    "TOO_MANY_TEETH": ("error", f"more than {MAX_TEETH} tooth objects"),
-    "LABEL_JAW": ("warning", "an upper tooth (1-16) sits below the lower teeth or vice versa"),
+    "SHAPE_IRREGULAR": ("warning", f"outline unusually irregular: solidity < {LOW_SOLIDITY} and robust z < -{ROBUST_Z} "
+                                   "for its type, or split into several pieces"),
+    "TOO_MANY_TEETH": ("warning", f"more than {MAX_TEETH} tooth objects (typically mixed dentition: primary teeth "
+                                  "and their permanent successors)"),
+    "LABEL_JAW": ("warning", "an upper tooth (1-16) sits below the opposing lower teeth next to it, or vice versa"),
     "LABEL_ORDER": ("warning", "tooth numbers are out of left-right order along the arch (possible swap)"),
     "MASK_POLY_DISAGREE": ("warning", "the machine mask and the polygon for this tooth disagree (IoU < 0.8)"),
     "YOLO_FORMAT": ("error", "YOLO label line malformed (class id, odd coordinate count or values outside 0-1)"),
@@ -264,7 +268,7 @@ def pair_issues(objects, masks, image):
             seen[o["tooth"]] += 1
     for n, k in seen.items():
         if k > 1:
-            out.append(issue(image, "TOOTH_REPEATED", f"tooth {n} annotated {k} times", str(n)))
+            out.append(issue(image, "TOOTH_REPEATED", f"tooth number {n} used for {k} different objects", str(n)))
     if len(objects) > MAX_TEETH:
         out.append(issue(image, "TOO_MANY_TEETH", f"{len(objects)} objects"))
     if len(masks) < 2:
@@ -297,15 +301,24 @@ def order_issues(stats, image):
     pts = [s for s in stats if 1 <= s["tooth"] <= 32 and not math.isnan(s["cx"])]
     up = [s for s in pts if s["tooth"] <= 16]
     lo = [s for s in pts if s["tooth"] > 16]
-    if up and lo:
-        mid = (np.median([s["cy"] for s in up]) + np.median([s["cy"] for s in lo])) / 2
-        flip = np.median([s["cy"] for s in up]) > np.median([s["cy"] for s in lo])  # image upside down
-        for s in pts:
-            wrong = (s["cy"] > mid) if (s["tooth"] <= 16) != flip else (s["cy"] < mid)
-            if wrong:
-                out.append(issue(image, "LABEL_JAW", f"tooth {s['tooth']} is on the "
-                                 f"{'lower' if s['tooth'] <= 16 else 'upper'} side of the arch", str(s["tooth"])))
     tol = ORDER_TOL * float(np.median([s["width"] for s in pts])) if pts else 0.0
+    if up and lo:
+        # compare each tooth with the opposing teeth directly above / below it, not with one global line:
+        # the occlusal plane curves upward towards the back of the mouth in a panoramic image
+        flip = np.median([s["cy"] for s in up]) > np.median([s["cy"] for s in lo])  # image upside down
+        reach = 3 * tol / ORDER_TOL if tol else 0.0                               # 1.5 median tooth widths
+        for s in pts:
+            opp = lo if s["tooth"] <= 16 else up
+            near = sorted(opp, key=lambda o: abs(o["cx"] - s["cx"]))[:2]
+            near = [o for o in near if abs(o["cx"] - s["cx"]) <= reach]
+            if not near:
+                continue
+            ref = float(np.mean([o["cy"] for o in near]))
+            wrong = (s["cy"] > ref) if (s["tooth"] <= 16) != flip else (s["cy"] < ref)
+            if wrong:
+                side = "below" if s["tooth"] <= 16 else "above"
+                out.append(issue(image, "LABEL_JAW", f"tooth {s['tooth']} sits {side} the opposing teeth "
+                                 f"{', '.join(str(o['tooth']) for o in near)}", str(s["tooth"])))
     for arch, sign in ((up, 1), (lo, -1)):
         arch = sorted(arch, key=lambda s: s["tooth"])
         for a, b in zip(arch, arch[1:]):
@@ -340,7 +353,7 @@ def outlier_issues(rows):
                 out.append(issue(r["image"], "SIZE_SMALL", f"{r['area_frac']:.4%} of the image (z {a:.1f})", r["label"]))
             elif a > ROBUST_Z:
                 out.append(issue(r["image"], "SIZE_LARGE", f"{r['area_frac']:.4%} of the image (z {a:.1f})", r["label"]))
-            if s < -ROBUST_Z or r["pieces"] > 1:
+            if (s < -ROBUST_Z and r["solidity"] < LOW_SOLIDITY) or r["pieces"] > 1:
                 why = f"{r['pieces']} separate pieces" if r["pieces"] > 1 else f"solidity {r['solidity']:.2f} (z {s:.1f})"
                 out.append(issue(r["image"], "SHAPE_IRREGULAR", why, r["label"]))
     return out

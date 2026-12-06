@@ -113,13 +113,21 @@ def check_one(img_path, ann_dir, mask_dir, v2t):
         st = R.shape_stats(o, m)
         st.update(tooth=o["tooth"], label=o["label"], image=name,
                   area_frac=st["area"] / max(m.size, 1), type=tooth_type(o["tooth"]))
-        if rec["ann_source"] == "json" and mask_s is not None and o["title"] in t2v and mask_s.shape == m.shape:
-            mm = mask_s == t2v[o["title"]]
-            u = (mm | m).sum()
-            if u and (mm & m).sum() / u < 0.8:
-                issues.append(R.issue(name, "MASK_POLY_DISAGREE", f"IoU {(mm & m).sum() / u:.2f}", o["label"]))
         masks.append(m)
         stats.append(st)
+    if rec["ann_source"] == "json" and mask_s is not None and masks and mask_s.shape == masks[0].shape:
+        # a label map holds one class per pixel, so where two polygons overlap the mask can only agree
+        # with one of them: compare outside the overlaps only
+        single = np.sum(masks, axis=0) <= 1
+        for o, m in zip(objects, masks):
+            if o["title"] not in t2v:
+                continue
+            mm = (mask_s == t2v[o["title"]]) & single
+            mp_ = m & single
+            u = (mm | mp_).sum()
+            if u and (mm & mp_).sum() / u < 0.8:
+                issues.append(R.issue(name, "MASK_POLY_DISAGREE", f"IoU {(mm & mp_).sum() / u:.2f} outside overlaps",
+                                      o["label"]))
     issues += R.pair_issues(objects, masks, name)
     single = Counter(o["tooth"] for o in objects)
     issues += R.order_issues([st for st in stats if single[st["tooth"]] == 1], name)
