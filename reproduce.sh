@@ -75,6 +75,7 @@ stage_data() {
 }
 
 stage_baseline() {
+  need_data
   for s in $SEEDS; do
     python src/train.py --data "$DATA" --seed "$s" --name "baseline_s$s"
   done
@@ -86,6 +87,7 @@ stage_baseline() {
 }
 
 stage_analyze() {
+  need_data
   python src/analyze.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES/analysis" --runs $(weights baseline)
   python src/failures.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES/failures" --runs $(weights baseline)
   python src/degrade.py --data "$DATA" --data-root "$YOLO_DIR" --work "$DATA_DIR/degraded" \
@@ -95,10 +97,14 @@ stage_analyze() {
 }
 
 stage_demo() {
+  need_data
   first=$(weights baseline | head -1)
   python src/demo.py --weights "$first" --data-root "$YOLO_DIR" --out "$RES/demo" \
     --failures-csv "$RES/failures/failures_worst20.csv" ${DEMO_IMAGES:+--images "$DEMO_IMAGES"}
 }
+
+# a fresh runtime has no dataset yet: build it before any stage that needs it
+need_data() { if [[ ! -f "$DATA" ]]; then echo "Dataset not built yet: running the data stage first"; stage_data; fi; }
 
 stage_qa() {
   # dataset validation on the raw export (and the converted YOLO copy, if built)
@@ -118,6 +124,7 @@ improved_trained() { [[ -f "$RUNS_DIR/improved_s${SEEDS%% *}/weights/best.pt" ]]
 both_groups() { group_runs baseline baseline; if improved_trained; then group_runs improved improved; fi; }
 
 stage_improve() {
+  need_data
   if [[ "${SMOKE:-0}" == "1" ]]; then CHANGES="mosaic=0.0 imgsz=384"; else CHANGES=$(python - <<'EOF'
 import sys, yaml
 e = yaml.safe_load(open("experiments/improve.yaml"))
@@ -142,15 +149,18 @@ EOF
 }
 
 stage_quality() {
+  need_data
   python src/segquality.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES_I/quality" --runs $(both_groups)
 }
 
 stage_unseen() {
+  need_data
   python src/unseen.py --data "$DATA" --data-root "$YOLO_DIR" --out "$RES_I/unseen" \
     --splits "$YOLO_DIR/splits.json" --runs $(both_groups) ${EXTRA_IMAGES:+--extra "$EXTRA_IMAGES"}
 }
 
 stage_robust() {
+  need_data
   python src/degrade.py --data "$DATA" --data-root "$YOLO_DIR" --work "$DATA_DIR/degraded" \
     --out "$RES_I/robustness" --runs $(both_groups)
 }
@@ -160,6 +170,7 @@ stage_tests() {
 }
 
 stage_exp1() {
+  need_data
   if [[ "${SMOKE:-0}" == "1" ]]; then CHANGE="fliplr=0.0"; else CHANGE=$(python - <<'EOF'
 import sys, yaml
 e = yaml.safe_load(open("experiments/exp1.yaml"))
