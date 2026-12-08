@@ -6,8 +6,12 @@
 # more than two. On a T4, imgsz 1024 takes about 45 min per seed. If it runs out of GPU memory,
 # add  batch: 8  (Ultralytics accumulates gradients up to a nominal batch of 64 either way, so the
 # optimiser step is unchanged) and say so in the write-up.
+#
+# History: the first version used mosaic: 0.0 for the numbering weakness. Experiment 1 tested exactly
+# that and rejected it (numbering errors unchanged, missed teeth 54 -> 101), so it was replaced by
+# fliplr: 0.0 before the improved model was trained.
 name: improved
 changes:
-  mosaic: 0.0      # weakness 1: off-by-one tooth numbering (full-arch context in every training image)
+  fliplr: 0.0      # weakness 1: off-by-one numbering. Mirroring keeps the labels, so tooth 8 appears where 9 belongs
   imgsz: 1024      # weaknesses 2 and 3: missed teeth and imprecise outlines (1.6x more pixels per tooth)
 seeds: [0, 1, 2]

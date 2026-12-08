@@ -1,0 +1,1719 @@
+image,object,code,severity,message
+102.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.5)
+106.jpg,27,SIZE_SMALL,warning,0.2670% of the image (z -3.7)
+108.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.76 outside overlaps
+108.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.06 outside overlaps
+108.jpg,1,TOOTH_REPEATED,warning,tooth number 1 used for 2 different objects
+109.jpg,4,POLY_INCOMPLETE,warning,7 vertices
+109.jpg,29,POLY_INVALID,error,Self-intersection[838.195402298851 580.436781609195]
+109.jpg,5,SIZE_SMALL,warning,0.1938% of the image (z -5.0)
+109.jpg,4,SIZE_SMALL,warning,0.2106% of the image (z -4.6)
+112.jpg,13,SIZE_SMALL,warning,0.2335% of the image (z -4.1)
+112.jpg,21,SIZE_SMALL,warning,0.2533% of the image (z -3.7)
+112.jpg,19,SIZE_SMALL,warning,0.3578% of the image (z -3.8)
+113.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.78 (z -6.6)
+121.jpg,4,MASK_OVERLAP,warning,4 & 5: 26% of the smaller tooth
+121.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+121.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+121.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+121.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+121.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+121.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+121.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+121.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+121.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+121.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+121.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.15 outside overlaps
+121.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+121.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+121.jpg,5,SHAPE_IRREGULAR,warning,solidity 0.74 (z -7.9)
+121.jpg,5,SIZE_SMALL,warning,0.1698% of the image (z -5.6)
+121.jpg,14,SIZE_SMALL,warning,0.3644% of the image (z -3.7)
+121.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+121.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+121.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+121.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+121.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+121.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+121.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+121.jpg,-,TOO_MANY_TEETH,warning,38 objects
+122.jpg,6,SIZE_SMALL,warning,0.1709% of the image (z -5.7)
+123.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+123.jpg,12,POLY_INCOMPLETE,warning,6 vertices
+123.jpg,17,POLY_INCOMPLETE,warning,6 vertices
+123.jpg,21,POLY_INCOMPLETE,warning,7 vertices
+123.jpg,22,POLY_INCOMPLETE,warning,7 vertices
+123.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+123.jpg,24,POLY_INCOMPLETE,warning,5 vertices
+123.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+123.jpg,26,POLY_INCOMPLETE,warning,5 vertices
+123.jpg,27,POLY_INCOMPLETE,warning,6 vertices
+123.jpg,1,SHAPE_IRREGULAR,warning,solidity 0.40 (z -66.3)
+124.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+124.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+124.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+124.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+124.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+124.jpg,26,POLY_INCOMPLETE,warning,6 vertices
+124.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+125.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+125.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+125.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+125.jpg,26,POLY_INCOMPLETE,warning,5 vertices
+125.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+125.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+126.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+126.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+126.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+126.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+126.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+128.jpg,13,MASK_OVERLAP,warning,13 & 14: 29% of the smaller tooth
+128.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+128.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+128.jpg,3,POLY_INVALID,error,Ring Self-intersection[552 356]
+129.jpg,31,MASK_OVERLAP,warning,31 & 29: 95% of the smaller tooth
+129.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+129.jpg,18,MASK_POLY_DISAGREE,warning,IoU 0.06 outside overlaps
+129.jpg,29,POLY_INCOMPLETE,warning,3 vertices
+129.jpg,18,POLY_INCOMPLETE,warning,3 vertices
+129.jpg,29,SIZE_SMALL,warning,0.0153% of the image (z -17.2)
+129.jpg,18,SIZE_SMALL,warning,0.0793% of the image (z -11.0)
+129.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+129.jpg,18,TOOTH_REPEATED,warning,tooth number 18 used for 2 different objects
+13.jpg,10,POLY_INCOMPLETE,warning,6 vertices
+13.jpg,22,POLY_INCOMPLETE,warning,6 vertices
+13.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+131.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+132.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+133.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+133.jpg,21,POLY_INCOMPLETE,warning,longest edge 38% of perimeter
+133.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+134.jpg,28,MASK_OVERLAP,warning,28 & 29: 49% of the smaller tooth
+134.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+134.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+135.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+135.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+135.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+135.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+135.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+135.jpg,10,POLY_INCOMPLETE,warning,6 vertices
+135.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+135.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+135.jpg,10,TOOTH_REPEATED,warning,tooth number 10 used for 2 different objects
+136.jpg,5,POLY_INCOMPLETE,warning,longest edge 37% of perimeter
+136.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+136.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+137.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+137.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+137.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+138.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,4,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+139.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,8,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+139.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+14.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.70 outside overlaps
+14.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+14.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+14.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+14.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+14.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.35 outside overlaps
+14.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+14.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+14.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+14.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+14.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+14.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+14.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+14.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+14.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+14.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+14.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+14.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+14.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+14.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+14.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+14.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+14.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+14.jpg,5,SIZE_SMALL,warning,0.2588% of the image (z -3.6)
+14.jpg,9,TOOTH_REPEATED,warning,tooth number 9 used for 2 different objects
+14.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+14.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+14.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+14.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+14.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+14.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+14.jpg,30,TOOTH_REPEATED,warning,tooth number 30 used for 2 different objects
+14.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+14.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+14.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+14.jpg,-,TOO_MANY_TEETH,warning,40 objects
+140.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+140.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+141.jpg,4,POLY_INCOMPLETE,warning,7 vertices
+141.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+141.jpg,6,POLY_INCOMPLETE,warning,6 vertices
+141.jpg,7,POLY_INCOMPLETE,warning,5 vertices
+141.jpg,8,POLY_INCOMPLETE,warning,6 vertices
+141.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+141.jpg,10,POLY_INCOMPLETE,warning,6 vertices
+141.jpg,11,POLY_INCOMPLETE,warning,5 vertices
+141.jpg,22,POLY_INCOMPLETE,warning,7 vertices
+141.jpg,23,POLY_INCOMPLETE,warning,5 vertices
+141.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+141.jpg,25,POLY_INCOMPLETE,warning,5 vertices
+141.jpg,26,POLY_INCOMPLETE,warning,5 vertices
+141.jpg,27,POLY_INCOMPLETE,warning,6 vertices
+141.jpg,28,POLY_INCOMPLETE,warning,6 vertices
+141.jpg,29,POLY_INCOMPLETE,warning,7 vertices
+142.jpg,4,POLY_INCOMPLETE,warning,7 vertices
+142.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+142.jpg,12,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+142.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+142.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+142.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+142.jpg,8,POLY_INVALID,error,Self-intersection[998.028738690793 305.85432981069]
+143.jpg,21,POLY_INCOMPLETE,warning,7 vertices
+143.jpg,22,POLY_INCOMPLETE,warning,7 vertices
+143.jpg,24,POLY_INCOMPLETE,warning,5 vertices
+143.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+143.jpg,26,POLY_INCOMPLETE,warning,6 vertices
+143.jpg,29,POLY_INCOMPLETE,warning,7 vertices
+143.jpg,10,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+144.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+144.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+144.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+145.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+145.jpg,21,POLY_INCOMPLETE,warning,7 vertices
+145.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+145.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+145.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+148.jpg,6,MASK_OVERLAP,warning,6 & 5: 26% of the smaller tooth
+15.jpg,28,MASK_OVERLAP,warning,28 & 29: 25% of the smaller tooth
+15.jpg,4,MASK_OVERLAP,warning,4 & 5: 37% of the smaller tooth
+15.jpg,5,MASK_OVERLAP,warning,5 & 6: 28% of the smaller tooth
+15.jpg,7,MASK_OVERLAP,warning,7 & 8: 27% of the smaller tooth
+16.jpg,1,POLY_INCOMPLETE,warning,7 vertices
+16.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+16.jpg,19,POLY_INCOMPLETE,warning,7 vertices
+16.jpg,19,SIZE_SMALL,warning,0.3204% of the image (z -4.3)
+161.jpg,5,POLY_INCOMPLETE,warning,6 vertices
+161.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+161.jpg,13,POLY_INCOMPLETE,warning,6 vertices
+161.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+161.jpg,6,SIZE_SMALL,warning,0.1823% of the image (z -5.4)
+161.jpg,5,SIZE_SMALL,warning,0.2220% of the image (z -4.3)
+162.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.76 outside overlaps
+162.jpg,3,POLY_INCOMPLETE,warning,5 vertices
+162.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+162.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+162.jpg,13,POLY_INCOMPLETE,warning,6 vertices
+162.jpg,13,POLY_INVALID,error,Self-intersection[1336.33075617575 595.901565151801]
+162.jpg,13,SHAPE_IRREGULAR,warning,solidity 0.48 (z -16.9)
+162.jpg,13,SIZE_SMALL,warning,0.1701% of the image (z -5.6)
+164.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+165.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+165.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+165.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+165.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+165.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+165.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+165.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+165.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+165.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+165.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.23 outside overlaps
+165.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+165.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+165.jpg,32,POLY_INCOMPLETE,warning,7 vertices
+165.jpg,11,POLY_INCOMPLETE,warning,7 vertices
+165.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.79 (z -6.4)
+165.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+165.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.72 (z -4.2)
+165.jpg,11,SIZE_SMALL,warning,0.2581% of the image (z -3.9)
+165.jpg,28,SIZE_SMALL,warning,0.1739% of the image (z -5.5)
+165.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+165.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+165.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+165.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+165.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+165.jpg,-,TOO_MANY_TEETH,warning,36 objects
+169.jpg,26,POLY_INVALID,error,Self-intersection[914.439024390244 770.073170731707]
+169.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.71 (z -4.3)
+169.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.8)
+17.jpg,24,MASK_OVERLAP,warning,24 & 25: 29% of the smaller tooth
+17.jpg,26,MASK_OVERLAP,warning,26 & 25: 34% of the smaller tooth
+17.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+17.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.23 outside overlaps
+17.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+17.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.26 outside overlaps
+17.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+17.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+17.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+17.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+17.jpg,6,POLY_INCOMPLETE,warning,5 vertices
+17.jpg,11,POLY_INCOMPLETE,warning,7 vertices
+17.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+17.jpg,12,POLY_INCOMPLETE,warning,6 vertices
+17.jpg,13,POLY_INCOMPLETE,warning,7 vertices
+17.jpg,13,POLY_INCOMPLETE,warning,7 vertices
+17.jpg,6,POLY_INVALID,error,Self-intersection[720.25 571.75]
+17.jpg,6,SIZE_SMALL,warning,0.2567% of the image (z -3.9)
+17.jpg,11,SIZE_SMALL,warning,0.2505% of the image (z -4.0)
+17.jpg,12,SIZE_SMALL,warning,0.2471% of the image (z -3.8)
+17.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+17.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+17.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+17.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+17.jpg,-,TOO_MANY_TEETH,warning,36 objects
+178.jpg,-,ANN_EMPTY,warning,annotation file has no tooth objects
+18.jpg,1,SIZE_SMALL,warning,0.2579% of the image (z -3.5)
+182.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+19.jpg,11,MASK_OVERLAP,warning,11 & 10: 47% of the smaller tooth
+193.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+193.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+193.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+193.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.34 outside overlaps
+193.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+193.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+193.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+193.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.34 outside overlaps
+193.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+193.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.23 outside overlaps
+193.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+193.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+193.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+193.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+193.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+193.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+193.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+193.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+193.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+193.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+193.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+193.jpg,8,POLY_INCOMPLETE,warning,7 vertices
+193.jpg,12,POLY_INCOMPLETE,warning,6 vertices
+193.jpg,13,POLY_INCOMPLETE,warning,6 vertices
+193.jpg,15,POLY_INCOMPLETE,warning,7 vertices
+193.jpg,22,POLY_INCOMPLETE,warning,7 vertices
+193.jpg,17,POLY_INCOMPLETE,warning,6 vertices
+193.jpg,28,SHAPE_IRREGULAR,warning,solidity 0.69 (z -9.6)
+193.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.74 (z -8.1)
+193.jpg,22,SIZE_SMALL,warning,0.2119% of the image (z -4.7)
+193.jpg,12,SIZE_SMALL,warning,0.1449% of the image (z -6.4)
+193.jpg,17,SIZE_SMALL,warning,0.2505% of the image (z -3.6)
+193.jpg,32,SIZE_SMALL,warning,0.2547% of the image (z -3.6)
+193.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+193.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+193.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+193.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+193.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+193.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+193.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+193.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+193.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+193.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+193.jpg,-,TOO_MANY_TEETH,warning,41 objects
+194.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+194.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+194.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+195.jpg,20,POLY_INCOMPLETE,warning,longest edge 38% of perimeter
+195.jpg,21,POLY_INCOMPLETE,warning,longest edge 39% of perimeter
+195.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+195.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+196.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+196.jpg,8,POLY_INCOMPLETE,warning,6 vertices
+196.jpg,9,POLY_INCOMPLETE,warning,6 vertices
+196.jpg,21,POLY_INCOMPLETE,warning,7 vertices
+196.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+197.jpg,23,POLY_INCOMPLETE,warning,longest edge 39% of perimeter
+197.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+197.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+198.jpg,20,POLY_INCOMPLETE,warning,7 vertices
+198.jpg,21,POLY_INCOMPLETE,warning,5 vertices
+198.jpg,22,POLY_INCOMPLETE,warning,7 vertices
+198.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+198.jpg,24,POLY_INCOMPLETE,warning,4 vertices
+198.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+198.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.8)
+199.jpg,6,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+199.jpg,9,POLY_INCOMPLETE,warning,6 vertices
+199.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+199.jpg,13,POLY_INCOMPLETE,warning,7 vertices
+199.jpg,14,POLY_INCOMPLETE,warning,7 vertices
+199.jpg,24,POLY_INCOMPLETE,warning,3 vertices
+199.jpg,25,POLY_INCOMPLETE,warning,3 vertices
+199.jpg,26,POLY_INCOMPLETE,warning,4 vertices
+199.jpg,29,POLY_INCOMPLETE,warning,longest edge 42% of perimeter
+199.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.70 (z -4.4)
+2.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+2.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+2.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+2.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+2.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+2.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+2.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.26 outside overlaps
+2.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+2.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.22 outside overlaps
+2.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.12 outside overlaps
+2.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+2.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+2.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+2.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.23 outside overlaps
+2.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+2.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+2.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+2.jpg,20,POLY_INCOMPLETE,warning,7 vertices
+2.jpg,22,SIZE_SMALL,warning,0.2800% of the image (z -3.5)
+2.jpg,27,SIZE_SMALL,warning,0.1678% of the image (z -5.8)
+2.jpg,6,SIZE_SMALL,warning,0.2693% of the image (z -3.7)
+2.jpg,21,SIZE_SMALL,warning,0.2304% of the image (z -4.2)
+2.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+2.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+2.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+2.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+2.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+2.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+2.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+2.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+2.jpg,-,TOO_MANY_TEETH,warning,40 objects
+20.jpg,21,POLY_INCOMPLETE,warning,longest edge 37% of perimeter
+20.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+20.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+200.jpg,2,POLY_INCOMPLETE,warning,longest edge 37% of perimeter
+200.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+200.jpg,21,POLY_INCOMPLETE,warning,7 vertices
+200.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+200.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+200.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+200.jpg,26,POLY_INCOMPLETE,warning,5 vertices
+200.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+201.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+201.jpg,30,POLY_INCOMPLETE,warning,7 vertices
+201.jpg,29,POLY_INCOMPLETE,warning,7 vertices
+201.jpg,21,POLY_INCOMPLETE,warning,7 vertices
+201.jpg,29,SIZE_SMALL,warning,0.2274% of the image (z -4.2)
+201.jpg,21,SIZE_SMALL,warning,0.1480% of the image (z -6.3)
+201.jpg,30,SIZE_SMALL,warning,0.2068% of the image (z -6.4)
+202.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.12 outside overlaps
+202.jpg,7,POLY_INCOMPLETE,warning,6 vertices
+202.jpg,20,POLY_INCOMPLETE,warning,7 vertices
+202.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+202.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+202.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+202.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.6)
+202.jpg,17,SHAPE_IRREGULAR,warning,solidity 0.71 (z -31.8)
+202.jpg,7,SIZE_SMALL,warning,0.1053% of the image (z -4.0)
+202.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+203.jpg,6,MASK_OVERLAP,warning,6 & 5: 34% of the smaller tooth
+203.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.74 outside overlaps
+203.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+203.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+203.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+203.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+203.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+203.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+203.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+203.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+203.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+203.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+203.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+203.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+203.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+203.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.69 outside overlaps
+203.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+203.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+203.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+203.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+203.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+203.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+203.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+203.jpg,9,POLY_INCOMPLETE,warning,4 vertices
+203.jpg,5,SHAPE_IRREGULAR,warning,solidity 0.78 (z -6.8)
+203.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.6)
+203.jpg,30,SIZE_SMALL,warning,0.2692% of the image (z -5.1)
+203.jpg,19,SIZE_SMALL,warning,0.2526% of the image (z -5.4)
+203.jpg,9,TOOTH_REPEATED,warning,tooth number 9 used for 2 different objects
+203.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+203.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+203.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+203.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+203.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+203.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+203.jpg,30,TOOTH_REPEATED,warning,tooth number 30 used for 2 different objects
+203.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+203.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+203.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+203.jpg,-,TOO_MANY_TEETH,warning,38 objects
+204.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+204.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+204.jpg,13,POLY_INCOMPLETE,warning,7 vertices
+204.jpg,16,POLY_INVALID,error,Self-intersection[1567.1921182266 509.162561576355]
+205.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+205.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+205.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+205.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+205.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+205.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+205.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+205.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+205.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+205.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+205.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+205.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+205.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+205.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+205.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+205.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+205.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+205.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+205.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+205.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+205.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+205.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+205.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+205.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+205.jpg,11,POLY_INCOMPLETE,warning,6 vertices
+205.jpg,6,POLY_INCOMPLETE,warning,6 vertices
+205.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.70 (z -9.2)
+205.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.75 (z -7.8)
+205.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.65 (z -5.2)
+205.jpg,12,SIZE_SMALL,warning,0.2616% of the image (z -3.5)
+205.jpg,19,SIZE_SMALL,warning,0.3589% of the image (z -3.8)
+205.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+205.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+205.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+205.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+205.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+205.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+205.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+205.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+205.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+205.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+205.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+205.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+205.jpg,-,TOO_MANY_TEETH,warning,40 objects
+206.jpg,24,POLY_INCOMPLETE,warning,5 vertices
+207.jpg,25,POLY_INCOMPLETE,warning,longest edge 38% of perimeter
+209.jpg,5,MASK_OVERLAP,warning,5 & 6: 35% of the smaller tooth
+209.jpg,11,MASK_OVERLAP,warning,11 & 12: 27% of the smaller tooth
+209.jpg,7,POLY_INCOMPLETE,warning,5 vertices
+209.jpg,8,POLY_INCOMPLETE,warning,7 vertices
+209.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+209.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+209.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+209.jpg,26,POLY_INCOMPLETE,warning,3 vertices
+209.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+21.jpg,3,POLY_INCOMPLETE,warning,7 vertices
+21.jpg,8,POLY_INCOMPLETE,warning,6 vertices
+21.jpg,9,POLY_INCOMPLETE,warning,7 vertices
+21.jpg,10,POLY_INCOMPLETE,warning,4 vertices
+21.jpg,11,POLY_INCOMPLETE,warning,5 vertices
+21.jpg,22,POLY_INCOMPLETE,warning,longest edge 35% of perimeter
+21.jpg,23,POLY_INCOMPLETE,warning,longest edge 43% of perimeter
+210.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.74 outside overlaps
+210.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+210.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+210.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.66 outside overlaps
+210.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+210.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+210.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+210.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+210.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+210.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+210.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+210.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+210.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+210.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+210.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+210.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+210.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+210.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+210.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+210.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+210.jpg,23,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+210.jpg,23,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+210.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+210.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+210.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+210.jpg,32,POLY_INCOMPLETE,warning,7 vertices
+210.jpg,4,POLY_INCOMPLETE,warning,7 vertices
+210.jpg,7,POLY_INCOMPLETE,warning,5 vertices
+210.jpg,20,POLY_INCOMPLETE,warning,6 vertices
+210.jpg,23,POLY_INCOMPLETE,warning,5 vertices
+210.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+210.jpg,29,POLY_INCOMPLETE,warning,5 vertices
+210.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.69 (z -4.6)
+210.jpg,1,SHAPE_IRREGULAR,warning,solidity 0.78 (z -24.0)
+210.jpg,16,SHAPE_IRREGULAR,warning,solidity 0.77 (z -25.2)
+210.jpg,17,SHAPE_IRREGULAR,warning,solidity 0.80 (z -22.1)
+210.jpg,4,SIZE_SMALL,warning,0.2581% of the image (z -3.6)
+210.jpg,13,SIZE_SMALL,warning,0.2436% of the image (z -3.9)
+210.jpg,20,SIZE_SMALL,warning,0.1808% of the image (z -5.3)
+210.jpg,3,SIZE_SMALL,warning,0.2926% of the image (z -4.7)
+210.jpg,14,SIZE_SMALL,warning,0.2222% of the image (z -6.1)
+210.jpg,32,SIZE_SMALL,warning,0.2050% of the image (z -4.4)
+210.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+210.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+210.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+210.jpg,8,TOOTH_REPEATED,warning,tooth number 8 used for 2 different objects
+210.jpg,9,TOOTH_REPEATED,warning,tooth number 9 used for 2 different objects
+210.jpg,10,TOOTH_REPEATED,warning,tooth number 10 used for 2 different objects
+210.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+210.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+210.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+210.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+210.jpg,23,TOOTH_REPEATED,warning,tooth number 23 used for 2 different objects
+210.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+210.jpg,-,TOO_MANY_TEETH,warning,42 objects
+211.jpg,13,POLY_INCOMPLETE,warning,longest edge 35% of perimeter
+212.jpg,2,MASK_POLY_DISAGREE,warning,IoU 0.01 outside overlaps
+212.jpg,2,POLY_INCOMPLETE,warning,6 vertices
+212.jpg,2,SIZE_SMALL,warning,0.0587% of the image (z -12.4)
+212.jpg,2,TOOTH_REPEATED,warning,tooth number 2 used for 2 different objects
+213.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+214.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+214.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+214.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.35 outside overlaps
+214.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+214.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+214.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+214.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.23 outside overlaps
+214.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.72 outside overlaps
+214.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+214.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.70 outside overlaps
+214.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+214.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+214.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+214.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+214.jpg,15,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+214.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+214.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.35 outside overlaps
+214.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+214.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+214.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+214.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+214.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+214.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.70 outside overlaps
+214.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+214.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+214.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+214.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+214.jpg,15,POLY_INCOMPLETE,warning,4 vertices
+214.jpg,27,SIZE_SMALL,warning,0.2678% of the image (z -3.7)
+214.jpg,21,SIZE_SMALL,warning,0.2498% of the image (z -3.8)
+214.jpg,15,SIZE_SMALL,warning,0.0649% of the image (z -11.9)
+214.jpg,19,SIZE_SMALL,warning,0.3699% of the image (z -3.6)
+214.jpg,30,SIZE_SMALL,warning,0.3333% of the image (z -4.1)
+214.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+214.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+214.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+214.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+214.jpg,10,TOOTH_REPEATED,warning,tooth number 10 used for 2 different objects
+214.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+214.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+214.jpg,15,TOOTH_REPEATED,warning,tooth number 15 used for 2 different objects
+214.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+214.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+214.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+214.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+214.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+214.jpg,30,TOOTH_REPEATED,warning,tooth number 30 used for 2 different objects
+214.jpg,-,TOO_MANY_TEETH,warning,43 objects
+215.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+215.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+215.jpg,7,POLY_INCOMPLETE,warning,longest edge 40% of perimeter
+215.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+216.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+219.jpg,12,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+219.jpg,13,POLY_INCOMPLETE,warning,longest edge 39% of perimeter
+22.jpg,7,POLY_INCOMPLETE,warning,4 vertices
+22.jpg,5,POLY_INCOMPLETE,warning,5 vertices
+22.jpg,5,SIZE_SMALL,warning,0.2136% of the image (z -4.5)
+22.jpg,19,SIZE_SMALL,warning,0.2892% of the image (z -4.8)
+22.jpg,30,SIZE_SMALL,warning,0.3265% of the image (z -4.2)
+220.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+220.jpg,12,POLY_INCOMPLETE,warning,5 vertices
+221.jpg,29,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+221.jpg,5,POLY_INCOMPLETE,warning,5 vertices
+221.jpg,11,POLY_INCOMPLETE,warning,longest edge 43% of perimeter
+221.jpg,4,SIZE_SMALL,warning,0.2281% of the image (z -4.2)
+221.jpg,5,SIZE_SMALL,warning,0.1610% of the image (z -5.9)
+222.jpg,13,MASK_OVERLAP,warning,13 & 12: 41% of the smaller tooth
+222.jpg,6,POLY_INCOMPLETE,warning,longest edge 36% of perimeter
+222.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+222.jpg,1,POLY_INVALID,error,Self-intersection[449.281329923274 393.580562659847]
+223.jpg,-,DUP_SCAN,warning,"re-export of 222.jpg (image 0.999, text strip 0.898)"
+225.jpg,22,MASK_OVERLAP,warning,22 & 23: 97% of the smaller tooth
+225.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+225.jpg,23,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+225.jpg,22,SIZE_SMALL,warning,0.2426% of the image (z -4.1)
+225.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+226.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+226.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+226.jpg,1,POLY_INCOMPLETE,warning,7 vertices
+226.jpg,1,SIZE_SMALL,warning,0.2167% of the image (z -4.2)
+226.jpg,1,TOOTH_REPEATED,warning,tooth number 1 used for 2 different objects
+228.jpg,31,MASK_POLY_DISAGREE,warning,IoU 0.02 outside overlaps
+228.jpg,31,MASK_POLY_DISAGREE,warning,IoU 0.02 outside overlaps
+228.jpg,31,POLY_INCOMPLETE,warning,longest edge 39% of perimeter
+228.jpg,31,POLY_INCOMPLETE,warning,7 vertices
+228.jpg,21,SIZE_SMALL,warning,0.2197% of the image (z -4.4)
+228.jpg,29,SIZE_SMALL,warning,0.1915% of the image (z -5.0)
+228.jpg,30,SIZE_SMALL,warning,0.3654% of the image (z -3.7)
+228.jpg,31,SIZE_SMALL,warning,0.1099% of the image (z -9.4)
+228.jpg,31,SIZE_SMALL,warning,0.0458% of the image (z -13.6)
+228.jpg,31,TOOTH_REPEATED,warning,tooth number 31 used for 3 different objects
+23.jpg,1,MASK_OVERLAP,warning,1 & 4: 98% of the smaller tooth
+23.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+23.jpg,1,POLY_INCOMPLETE,warning,3 vertices
+23.jpg,4,POLY_INVALID,error,Self-intersection[697.032608695652 347.70652173913]
+23.jpg,1,SIZE_SMALL,warning,0.0328% of the image (z -11.6)
+230.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.05 outside overlaps
+230.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+230.jpg,10,SIZE_SMALL,warning,0.1213% of the image (z -3.6)
+230.jpg,10,TOOTH_REPEATED,warning,tooth number 10 used for 2 different objects
+231.jpg,5,POLY_INCOMPLETE,warning,6 vertices
+231.jpg,13,POLY_INCOMPLETE,warning,6 vertices
+231.jpg,5,SIZE_SMALL,warning,0.2106% of the image (z -4.6)
+231.jpg,13,SIZE_SMALL,warning,0.1862% of the image (z -5.2)
+231.jpg,3,SIZE_SMALL,warning,0.2411% of the image (z -5.7)
+233.jpg,-,DUP_SCAN,warning,"re-export of 232.jpg (image 0.901, text strip 0.879)"
+234.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+234.jpg,7,SIZE_SMALL,warning,0.1244% of the image (z -3.6)
+234.jpg,10,SIZE_SMALL,warning,0.0877% of the image (z -4.5)
+24.jpg,27,SIZE_SMALL,warning,0.2327% of the image (z -4.3)
+24.jpg,11,SIZE_SMALL,warning,0.2609% of the image (z -3.8)
+241.jpg,15,POLY_INCOMPLETE,warning,7 vertices
+241.jpg,15,SIZE_SMALL,warning,0.0847% of the image (z -10.7)
+246.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+246.jpg,26,POLY_INVALID,error,Self-intersection[976 598]
+247.jpg,28,MASK_OVERLAP,warning,28 & 27: 28% of the smaller tooth
+247.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+247.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+247.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+247.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+247.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+247.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+247.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+247.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+247.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+247.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+247.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+247.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+247.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+247.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.35 outside overlaps
+247.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+247.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+247.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+247.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+247.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+247.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+247.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+247.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+247.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+247.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+247.jpg,28,SHAPE_IRREGULAR,warning,solidity 0.79 (z -6.3)
+247.jpg,22,SIZE_SMALL,warning,0.2457% of the image (z -4.1)
+247.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+247.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+247.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+247.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+247.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+247.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+247.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+247.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+247.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+247.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+247.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+247.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+247.jpg,-,TOO_MANY_TEETH,warning,40 objects
+25.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+25.jpg,11,POLY_ZERO_AREA,error,polygon encloses no area
+25.jpg,11,SIZE_SMALL,warning,0.0023% of the image (z -24.9)
+25.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+250.jpg,-,DUP_SCAN,warning,"re-export of 249.jpg (image 0.999, text strip 0.960)"
+251.jpg,18,POLY_INVALID,error,Self-intersection[1522.07142857143 550.218487394958]
+253.jpg,13,SIZE_SMALL,warning,0.2159% of the image (z -4.5)
+255.jpg,19,POLY_INVALID,error,Self-intersection[1375.72990353698 685.418006430868]
+257.jpg,29,SIZE_SMALL,warning,0.2269% of the image (z -4.2)
+259.jpg,9,MASK_OVERLAP,warning,9 & 24: 30% of the smaller tooth
+26.jpg,-,DUP_SCAN,warning,"re-export of 25.jpg (image 0.999, text strip 0.918)"
+26.jpg,9,POLY_INVALID,error,Self-intersection[1104.94706723891 530.998283261803]
+264.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.72 (z -4.1)
+265.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.7)
+268.jpg,13,MASK_OVERLAP,warning,13 & 12: 35% of the smaller tooth
+268.jpg,28,MASK_OVERLAP,warning,28 & 29: 28% of the smaller tooth
+269.jpg,14,POLY_INVALID,error,Self-intersection[1421.48165137615 443.385321100917]
+27.jpg,30,POLY_INVALID,error,Self-intersection[571.3095684803 652.063789868668]
+27.jpg,3,SIZE_SMALL,warning,0.3128% of the image (z -4.4)
+271.jpg,16,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+271.jpg,16,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+271.jpg,16,POLY_INCOMPLETE,warning,5 vertices
+271.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.71 (z -4.4)
+271.jpg,16,SIZE_SMALL,warning,0.2350% of the image (z -3.9)
+271.jpg,16,TOOTH_REPEATED,warning,tooth number 16 used for 2 different objects
+273.jpg,24,MASK_OVERLAP,warning,24 & 26: 26% of the smaller tooth
+274.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.71 (z -4.2)
+275.jpg,12,MASK_OVERLAP,warning,12 & 11: 29% of the smaller tooth
+277.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+277.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+277.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+277.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+277.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+277.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.26 outside overlaps
+277.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+277.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+277.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+277.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+277.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+277.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+277.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+277.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+277.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.66 outside overlaps
+277.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+277.jpg,26,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+277.jpg,26,POLY_INCOMPLETE,warning,3 vertices
+277.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.72 (z -8.8)
+277.jpg,26,SIZE_SMALL,warning,0.0083% of the image (z -10.8)
+277.jpg,6,SIZE_SMALL,warning,0.2740% of the image (z -3.6)
+277.jpg,27,SIZE_SMALL,warning,0.2091% of the image (z -4.8)
+277.jpg,11,SIZE_SMALL,warning,0.1926% of the image (z -5.2)
+277.jpg,28,SIZE_SMALL,warning,0.1601% of the image (z -5.9)
+277.jpg,21,SIZE_SMALL,warning,0.1753% of the image (z -5.5)
+277.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+277.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+277.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+277.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+277.jpg,26,TOOTH_REPEATED,warning,tooth number 26 used for 2 different objects
+277.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+277.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+277.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+277.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+277.jpg,-,TOO_MANY_TEETH,warning,37 objects
+278.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+278.jpg,6,POLY_INCOMPLETE,warning,3 vertices
+278.jpg,6,SIZE_SMALL,warning,0.0168% of the image (z -16.0)
+278.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+28.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+28.jpg,19,SIZE_SMALL,warning,0.3212% of the image (z -4.3)
+283.jpg,8,POLY_INCOMPLETE,warning,6 vertices
+283.jpg,9,POLY_INCOMPLETE,warning,6 vertices
+283.jpg,10,POLY_INCOMPLETE,warning,6 vertices
+283.jpg,30,POLY_INVALID,error,Self-intersection[667.105519480519 656.202922077922]
+284.jpg,11,MASK_OVERLAP,warning,11 & 12: 29% of the smaller tooth
+285.jpg,-,DIM_UNUSUAL,warning,1394x1024 (size far from the dataset's typical value)
+285.jpg,-,DIM_UNUSUAL,warning,1394x1024 (aspect ratio far from the dataset's typical value)
+285.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+285.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+285.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+285.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+285.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+285.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+285.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.35 outside overlaps
+285.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+285.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+285.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+285.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.66 outside overlaps
+285.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+285.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+285.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+285.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+285.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.13 outside overlaps
+285.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+285.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+285.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+285.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.70 outside overlaps
+285.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+285.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+285.jpg,1,POLY_INCOMPLETE,warning,6 vertices
+285.jpg,16,POLY_INVALID,error,Self-intersection[1185.27504553734 401.342440801457]
+285.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.77 (z -6.9)
+285.jpg,28,SHAPE_IRREGULAR,warning,solidity 0.73 (z -8.4)
+285.jpg,12,SIZE_SMALL,warning,0.2254% of the image (z -4.3)
+285.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+285.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+285.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+285.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+285.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+285.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+285.jpg,8,TOOTH_REPEATED,warning,tooth number 8 used for 2 different objects
+285.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 3 different objects
+285.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+285.jpg,9,TOOTH_REPEATED,warning,tooth number 9 used for 2 different objects
+285.jpg,-,TOO_MANY_TEETH,warning,42 objects
+293.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+293.jpg,2,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+293.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+293.jpg,4,POLY_INCOMPLETE,warning,3 vertices
+293.jpg,2,POLY_INCOMPLETE,warning,3 vertices
+293.jpg,29,POLY_INCOMPLETE,warning,3 vertices
+293.jpg,28,POLY_INCOMPLETE,warning,5 vertices
+293.jpg,4,SIZE_SMALL,warning,0.0183% of the image (z -16.3)
+293.jpg,29,SIZE_SMALL,warning,0.0183% of the image (z -16.3)
+293.jpg,28,SIZE_SMALL,warning,0.1915% of the image (z -5.0)
+293.jpg,2,SIZE_SMALL,warning,0.0313% of the image (z -15.4)
+293.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+293.jpg,2,TOOTH_REPEATED,warning,tooth number 2 used for 2 different objects
+293.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+294.jpg,7,MASK_OVERLAP,warning,7 & 8: 25% of the smaller tooth
+294.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+294.jpg,32,SHAPE_IRREGULAR,warning,solidity 0.79 (z -23.0)
+30.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+30.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+30.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+30.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+30.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+30.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+30.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+30.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+30.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+30.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+30.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+30.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+30.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+30.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+30.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.34 outside overlaps
+30.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+30.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+30.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+30.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+30.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+30.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.66 (z -10.7)
+30.jpg,12,SIZE_SMALL,warning,0.2623% of the image (z -3.5)
+30.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+30.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+30.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+30.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+30.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+30.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+30.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+30.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+30.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+30.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+30.jpg,-,TOO_MANY_TEETH,warning,38 objects
+300.jpg,-,ANN_EMPTY,warning,annotation file has no tooth objects
+307.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+311.jpg,27,POLY_INVALID,error,Self-intersection[921 622]
+314.jpg,30,SIZE_SMALL,warning,0.2289% of the image (z -5.9)
+32.jpg,2,LABEL_ORDER,warning,tooth 1 and 2 are in the wrong left-right order
+32.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+32.jpg,1,POLY_ZERO_AREA,error,polygon encloses no area
+32.jpg,1,SIZE_SMALL,warning,0.0023% of the image (z -22.0)
+320.jpg,18,SIZE_SMALL,warning,0.3540% of the image (z -3.8)
+321.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+321.jpg,30,POLY_INCOMPLETE,warning,3 vertices
+321.jpg,30,SIZE_SMALL,warning,0.0114% of the image (z -20.2)
+321.jpg,30,TOOTH_REPEATED,warning,tooth number 30 used for 2 different objects
+323.jpg,17,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+323.jpg,18,MASK_POLY_DISAGREE,warning,IoU 0.01 outside overlaps
+323.jpg,17,POLY_INCOMPLETE,warning,3 vertices
+323.jpg,18,POLY_INCOMPLETE,warning,3 vertices
+323.jpg,32,SHAPE_IRREGULAR,warning,solidity 0.79 (z -23.4)
+323.jpg,18,SIZE_SMALL,warning,0.0305% of the image (z -15.5)
+323.jpg,17,SIZE_SMALL,warning,0.0641% of the image (z -9.0)
+323.jpg,17,TOOTH_REPEATED,warning,tooth number 17 used for 2 different objects
+323.jpg,18,TOOTH_REPEATED,warning,tooth number 18 used for 2 different objects
+324.jpg,2,POLY_INVALID,error,Self-intersection[505.162324649299 321.593186372745]
+325.jpg,2,POLY_INCOMPLETE,warning,7 vertices
+328.jpg,5,MASK_OVERLAP,warning,5 & 6: 26% of the smaller tooth
+329.jpg,7,MASK_OVERLAP,warning,7 & 8: 27% of the smaller tooth
+329.jpg,9,MASK_OVERLAP,warning,9 & 10: 28% of the smaller tooth
+329.jpg,28,SHAPE_IRREGULAR,warning,solidity 0.75 (z -7.6)
+331.jpg,7,MASK_OVERLAP,warning,7 & 6: 28% of the smaller tooth
+331.jpg,25,MASK_OVERLAP,warning,25 & 26: 41% of the smaller tooth
+331.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.80 outside overlaps
+331.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.18 outside overlaps
+331.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+331.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.34 outside overlaps
+331.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+331.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+331.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.69 outside overlaps
+331.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+331.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+331.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+331.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+331.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+331.jpg,1,POLY_INCOMPLETE,warning,6 vertices
+331.jpg,32,POLY_INCOMPLETE,warning,6 vertices
+331.jpg,17,POLY_INCOMPLETE,warning,7 vertices
+331.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.72 (z -8.7)
+331.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.61 (z -12.5)
+331.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.6)
+331.jpg,6,SIZE_SMALL,warning,0.2367% of the image (z -4.3)
+331.jpg,1,SIZE_SMALL,warning,0.1912% of the image (z -4.7)
+331.jpg,17,SIZE_SMALL,warning,0.1898% of the image (z -4.7)
+331.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+331.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+331.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+331.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+331.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+331.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+331.jpg,-,TOO_MANY_TEETH,warning,37 objects
+333.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+333.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+333.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+333.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+333.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.70 outside overlaps
+333.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.80 outside overlaps
+333.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+333.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+333.jpg,15,MASK_POLY_DISAGREE,warning,IoU 0.77 outside overlaps
+333.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+333.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+333.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+333.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+333.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.70 outside overlaps
+333.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+333.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+333.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+333.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+333.jpg,10,MASK_POLY_DISAGREE,warning,IoU 0.17 outside overlaps
+333.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+333.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+333.jpg,15,MASK_POLY_DISAGREE,warning,IoU 0.22 outside overlaps
+333.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.40 outside overlaps
+333.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+333.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+333.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+333.jpg,4,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,4,POLY_INCOMPLETE,warning,5 vertices
+333.jpg,5,POLY_INCOMPLETE,warning,6 vertices
+333.jpg,6,POLY_INCOMPLETE,warning,6 vertices
+333.jpg,22,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,27,POLY_INCOMPLETE,warning,6 vertices
+333.jpg,7,POLY_INCOMPLETE,warning,4 vertices
+333.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,15,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,29,POLY_INCOMPLETE,warning,7 vertices
+333.jpg,32,POLY_INCOMPLETE,warning,5 vertices
+333.jpg,27,SIZE_SMALL,warning,0.2774% of the image (z -3.6)
+333.jpg,14,SIZE_SMALL,warning,0.3285% of the image (z -4.2)
+333.jpg,15,SIZE_SMALL,warning,0.3106% of the image (z -4.5)
+333.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+333.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+333.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+333.jpg,10,TOOTH_REPEATED,warning,tooth number 10 used for 2 different objects
+333.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+333.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+333.jpg,15,TOOTH_REPEATED,warning,tooth number 15 used for 2 different objects
+333.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+333.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+333.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+333.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+333.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+333.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+333.jpg,-,TOO_MANY_TEETH,warning,44 objects
+335.jpg,20,POLY_INCOMPLETE,warning,6 vertices
+336.jpg,19,SIZE_SMALL,warning,0.1991% of the image (z -6.6)
+337.jpg,25,MASK_OVERLAP,warning,25 & 26: 26% of the smaller tooth
+337.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.72 (z -4.0)
+338.jpg,13,MASK_OVERLAP,warning,13 & 12: 33% of the smaller tooth
+338.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.69 outside overlaps
+338.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+338.jpg,13,POLY_INCOMPLETE,warning,7 vertices
+338.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.71 (z -9.0)
+338.jpg,13,SIZE_SMALL,warning,0.2167% of the image (z -4.4)
+338.jpg,19,SIZE_SMALL,warning,0.3113% of the image (z -4.4)
+338.jpg,1,SIZE_SMALL,warning,0.2037% of the image (z -4.4)
+338.jpg,16,SIZE_SMALL,warning,0.2403% of the image (z -3.8)
+338.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+339.jpg,13,MASK_OVERLAP,warning,13 & 12: 41% of the smaller tooth
+339.jpg,13,SIZE_SMALL,warning,0.2623% of the image (z -3.5)
+339.jpg,16,SIZE_SMALL,warning,0.2057% of the image (z -4.4)
+340.jpg,31,LABEL_ORDER,warning,tooth 30 and 31 are in the wrong left-right order
+340.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+340.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+340.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+340.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+340.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+340.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+340.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+340.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+340.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+340.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.69 outside overlaps
+340.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+340.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+340.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+340.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+340.jpg,12,POLY_INCOMPLETE,warning,6 vertices
+340.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.77 (z -7.0)
+340.jpg,21,SHAPE_IRREGULAR,warning,solidity 0.68 (z -9.9)
+340.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.72 (z -4.1)
+340.jpg,5,SIZE_SMALL,warning,0.2112% of the image (z -4.6)
+340.jpg,12,SIZE_SMALL,warning,0.1912% of the image (z -5.0)
+340.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+340.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+340.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+340.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+340.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+340.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+340.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+340.jpg,-,TOO_MANY_TEETH,warning,35 objects
+351.jpg,19,POLY_INVALID,error,Self-intersection[1393.5258302583 716.426199261993]
+352.jpg,26,MASK_OVERLAP,warning,26 & 27: 31% of the smaller tooth
+353.jpg,27,SIZE_SMALL,warning,0.2426% of the image (z -4.1)
+354.jpg,19,POLY_INCOMPLETE,warning,6 vertices
+354.jpg,30,POLY_INVALID,error,Self-intersection[652 731.712765957447]
+354.jpg,19,SIZE_SMALL,warning,0.2205% of the image (z -6.1)
+358.jpg,8,POLY_INCOMPLETE,warning,6 vertices
+358.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+358.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+359.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.79 (z -6.5)
+359.jpg,14,SIZE_SMALL,warning,0.2838% of the image (z -4.9)
+359.jpg,19,SIZE_SMALL,warning,0.2853% of the image (z -4.9)
+360.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+360.jpg,30,POLY_INCOMPLETE,warning,4 vertices
+360.jpg,3,SIZE_SMALL,warning,0.3296% of the image (z -4.2)
+360.jpg,15,SIZE_SMALL,warning,0.3746% of the image (z -3.6)
+360.jpg,30,SIZE_SMALL,warning,0.2426% of the image (z -5.6)
+362.jpg,15,POLY_INCOMPLETE,warning,7 vertices
+363.jpg,8,POLY_INCOMPLETE,warning,longest edge 38% of perimeter
+364.jpg,5,POLY_INCOMPLETE,warning,5 vertices
+365.jpg,7,POLY_INCOMPLETE,warning,7 vertices
+365.jpg,11,POLY_INCOMPLETE,warning,7 vertices
+365.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+365.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+365.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+367.jpg,15,LABEL_ORDER,warning,tooth 14 and 15 are in the wrong left-right order
+367.jpg,15,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+367.jpg,25,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+367.jpg,17,POLY_INCOMPLETE,warning,7 vertices
+367.jpg,25,POLY_INCOMPLETE,warning,3 vertices
+367.jpg,31,POLY_INCOMPLETE,warning,6 vertices
+367.jpg,15,POLY_ZERO_AREA,error,polygon encloses no area
+367.jpg,25,SIZE_SMALL,warning,0.0801% of the image (z -4.7)
+367.jpg,15,SIZE_SMALL,warning,0.0862% of the image (z -10.6)
+367.jpg,31,SIZE_SMALL,warning,0.3777% of the image (z -3.5)
+367.jpg,25,TOOTH_REPEATED,warning,tooth number 25 used for 2 different objects
+368.jpg,2,LABEL_ORDER,warning,tooth 1 and 2 are in the wrong left-right order
+368.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+368.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+368.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+368.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+368.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.79 outside overlaps
+368.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+368.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+368.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+368.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.26 outside overlaps
+368.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+368.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+368.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.19 outside overlaps
+368.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+368.jpg,19,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+368.jpg,2,POLY_INCOMPLETE,warning,7 vertices
+368.jpg,27,POLY_INCOMPLETE,warning,6 vertices
+368.jpg,12,POLY_INCOMPLETE,warning,6 vertices
+368.jpg,22,POLY_INCOMPLETE,warning,6 vertices
+368.jpg,7,POLY_INVALID,error,Self-intersection[752.396396396396 473.228228228228]
+368.jpg,1,SHAPE_IRREGULAR,warning,solidity 0.64 (z -39.9)
+368.jpg,27,SIZE_SMALL,warning,0.2298% of the image (z -4.4)
+368.jpg,22,SIZE_SMALL,warning,0.1477% of the image (z -6.4)
+368.jpg,12,SIZE_SMALL,warning,0.1843% of the image (z -5.2)
+368.jpg,29,SIZE_SMALL,warning,0.2160% of the image (z -4.5)
+368.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+368.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+368.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+368.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+368.jpg,19,TOOTH_REPEATED,warning,tooth number 19 used for 2 different objects
+368.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+368.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+368.jpg,-,TOO_MANY_TEETH,warning,37 objects
+369.jpg,29,POLY_INCOMPLETE,warning,7 vertices
+369.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+369.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+369.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+370.jpg,11,MASK_OVERLAP,warning,11 & 12: 39% of the smaller tooth
+374.jpg,8,MASK_OVERLAP,warning,8 & 25: 56% of the smaller tooth
+374.jpg,8,MASK_OVERLAP,warning,8 & 26: 26% of the smaller tooth
+374.jpg,9,MASK_OVERLAP,warning,9 & 24: 76% of the smaller tooth
+374.jpg,10,MASK_OVERLAP,warning,10 & 23: 60% of the smaller tooth
+374.jpg,6,MASK_OVERLAP,warning,6 & 5: 26% of the smaller tooth
+377.jpg,31,SIZE_SMALL,warning,0.3044% of the image (z -4.6)
+377.jpg,14,SIZE_SMALL,warning,0.3212% of the image (z -4.3)
+379.jpg,-,DUP_SCAN,warning,"re-export of 357.jpg (image 0.901, text strip 0.950)"
+38.jpg,11,MASK_OVERLAP,warning,11 & 12: 25% of the smaller tooth
+382.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+385.jpg,21,SIZE_SMALL,warning,0.2480% of the image (z -3.8)
+387.jpg,5,MASK_OVERLAP,warning,5 & 6: 30% of the smaller tooth
+39.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.7)
+395.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.78 outside overlaps
+395.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+395.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.18 outside overlaps
+395.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.28 outside overlaps
+395.jpg,11,SIZE_SMALL,warning,0.1732% of the image (z -5.6)
+395.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+395.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+395.jpg,-,TOO_MANY_TEETH,warning,34 objects
+397.jpg,5,LABEL_ORDER,warning,tooth 4 and 5 are in the wrong left-right order
+399.jpg,12,SIZE_SMALL,warning,0.1724% of the image (z -5.5)
+399.jpg,13,SIZE_SMALL,warning,0.2365% of the image (z -4.0)
+4.jpg,31,SIZE_SMALL,warning,0.2991% of the image (z -4.6)
+4.jpg,32,SIZE_SMALL,warning,0.1709% of the image (z -5.1)
+401.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.6)
+402.jpg,31,MASK_OVERLAP,warning,31 & 30: 100% of the smaller tooth
+402.jpg,30,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+402.jpg,30,POLY_INCOMPLETE,warning,4 vertices
+402.jpg,30,POLY_INVALID,error,Self-intersection[552.906474820144 504.978417266187]
+402.jpg,30,SIZE_SMALL,warning,0.0145% of the image (z -19.1)
+402.jpg,30,TOOTH_REPEATED,warning,tooth number 30 used for 2 different objects
+403.jpg,22,POLY_INCOMPLETE,warning,longest edge 35% of perimeter
+404.jpg,-,DUP_SCAN,warning,"re-export of 403.jpg (image 1.000, text strip 1.000)"
+410.jpg,22,POLY_INVALID,error,Self-intersection[1154.20679468242 709.125553914328]
+411.jpg,8,POLY_INCOMPLETE,warning,longest edge 40% of perimeter
+412.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+412.jpg,22,SIZE_SMALL,warning,0.1564% of the image (z -6.1)
+416.jpg,12,MASK_OVERLAP,warning,12 & 13: 30% of the smaller tooth
+419.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+419.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+419.jpg,9,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+419.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+419.jpg,2,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+419.jpg,2,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+419.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+419.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+419.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+419.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+419.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+419.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+419.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.78 (z -6.6)
+419.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.78 (z -6.7)
+419.jpg,22,SIZE_SMALL,warning,0.2495% of the image (z -4.0)
+419.jpg,21,SIZE_SMALL,warning,0.2426% of the image (z -3.9)
+419.jpg,8,TOOTH_REPEATED,warning,tooth number 8 used for 2 different objects
+419.jpg,9,TOOTH_REPEATED,warning,tooth number 9 used for 2 different objects
+419.jpg,2,TOOTH_REPEATED,warning,tooth number 2 used for 2 different objects
+419.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+419.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+419.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+419.jpg,-,TOO_MANY_TEETH,warning,33 objects
+42.jpg,21,POLY_INVALID,error,Self-intersection[1248.36258660508 633.461893764434]
+42.jpg,22,POLY_INVALID,error,Self-intersection[1116 723]
+420.jpg,16,MASK_POLY_DISAGREE,warning,IoU 0.15 outside overlaps
+420.jpg,16,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+420.jpg,14,POLY_INCOMPLETE,warning,7 vertices
+420.jpg,3,POLY_INVALID,error,Self-intersection[603.077669902913 301.184466019417]
+420.jpg,18,POLY_INVALID,error,Self-intersection[1528.31707317073 662.170731707317]
+420.jpg,14,SIZE_SMALL,warning,0.3639% of the image (z -3.7)
+420.jpg,16,TOOTH_REPEATED,warning,tooth number 16 used for 2 different objects
+421.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+421.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+421.jpg,15,POLY_INVALID,error,Self-intersection[1552.89846570397 442.618231046931]
+421.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.79 (z -6.2)
+421.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+423.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+424.jpg,32,POLY_INVALID,error,Self-intersection[443.820143884892 466.446043165468]
+425.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.6)
+427.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+427.jpg,17,POLY_INVALID,error,Self-intersection[1538.77083333333 659.458333333333]
+427.jpg,26,POLY_INVALID,error,Self-intersection[987.168110918544 817.705372616984]
+427.jpg,31,SHAPE_IRREGULAR,warning,solidity 0.71 (z -4.3)
+428.jpg,10,POLY_INVALID,error,Self-intersection[1182.70769230769 354.292307692308]
+428.jpg,23,POLY_INVALID,error,Self-intersection[1163.60249150623 732.208380520951]
+428.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.68 (z -4.9)
+433.jpg,17,POLY_INVALID,error,Self-intersection[1539.56346209701 626.722044728435]
+434.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.03 outside overlaps
+434.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+434.jpg,25,POLY_INVALID,error,Self-intersection[1024 701]
+434.jpg,14,POLY_ZERO_AREA,error,polygon encloses no area
+434.jpg,14,SIZE_SMALL,warning,0.0221% of the image (z -17.1)
+434.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+435.jpg,17,POLY_INVALID,error,Self-intersection[1680.28571428571 587.857142857143]
+435.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+435.jpg,17,SHAPE_IRREGULAR,warning,solidity 0.79 (z -22.5)
+436.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+437.jpg,25,POLY_INVALID,error,Self-intersection[972.803149606299 845.251968503937]
+441.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+442.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.80 outside overlaps
+442.jpg,21,POLY_INCOMPLETE,warning,6 vertices
+442.jpg,21,SIZE_SMALL,warning,0.1534% of the image (z -6.1)
+444.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+444.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.70 (z -4.4)
+445.jpg,6,MASK_OVERLAP,warning,6 & 7: 48% of the smaller tooth
+445.jpg,23,POLY_INCOMPLETE,warning,5 vertices
+446.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+446.jpg,8,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+446.jpg,8,TOOTH_REPEATED,warning,tooth number 8 used for 2 different objects
+447.jpg,6,POLY_INVALID,error,Self-intersection[812.07171314741 497.633466135458]
+447.jpg,10,POLY_INVALID,error,Self-intersection[1119.16040955631 394.023890784983]
+447.jpg,11,POLY_INVALID,error,Self-intersection[1228.31212723658 406.898608349901]
+45.jpg,20,MASK_OVERLAP,warning,20 & 21: 49% of the smaller tooth
+45.jpg,20,MASK_OVERLAP,warning,20 & 22: 27% of the smaller tooth
+45.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.73 (z -3.9)
+452.jpg,8,MASK_OVERLAP,warning,8 & 25: 30% of the smaller tooth
+452.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+453.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+453.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+453.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+453.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+453.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+453.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+453.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+453.jpg,23,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+453.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+453.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.73 outside overlaps
+453.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+453.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+453.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+453.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+453.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+453.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.24 outside overlaps
+453.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+453.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+453.jpg,23,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+453.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+453.jpg,2,POLY_INVALID,error,Self-intersection[454.436893203883 608.174757281553]
+453.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.75 (z -7.7)
+453.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.7)
+453.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.8)
+453.jpg,13,SIZE_SMALL,warning,0.2312% of the image (z -4.1)
+453.jpg,28,SIZE_SMALL,warning,0.2119% of the image (z -4.6)
+453.jpg,3,SIZE_SMALL,warning,0.3313% of the image (z -4.1)
+453.jpg,14,SIZE_SMALL,warning,0.3271% of the image (z -4.2)
+453.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+453.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+453.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+453.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+453.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+453.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+453.jpg,23,TOOTH_REPEATED,warning,tooth number 23 used for 2 different objects
+453.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+453.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+453.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+453.jpg,-,TOO_MANY_TEETH,warning,39 objects
+454.jpg,17,POLY_INCOMPLETE,warning,7 vertices
+455.jpg,18,POLY_INCOMPLETE,warning,7 vertices
+455.jpg,18,SIZE_SMALL,warning,0.2449% of the image (z -5.6)
+457.jpg,15,SIZE_SMALL,warning,0.3044% of the image (z -4.6)
+458.jpg,12,MASK_OVERLAP,warning,12 & 13: 35% of the smaller tooth
+458.jpg,29,SIZE_SMALL,warning,0.2174% of the image (z -4.4)
+459.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+460.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.78 (z -6.6)
+463.jpg,13,MASK_OVERLAP,warning,13 & 12: 30% of the smaller tooth
+468.jpg,15,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+468.jpg,15,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+468.jpg,15,TOOTH_REPEATED,warning,tooth number 15 used for 2 different objects
+469.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.72 outside overlaps
+469.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+469.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.77 outside overlaps
+469.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.20 outside overlaps
+469.jpg,11,POLY_INCOMPLETE,warning,7 vertices
+469.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+469.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.71 (z -4.2)
+469.jpg,11,SIZE_SMALL,warning,0.2342% of the image (z -4.3)
+469.jpg,6,SIZE_SMALL,warning,0.1724% of the image (z -5.7)
+469.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+469.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+47.jpg,10,MASK_OVERLAP,warning,10 & 11: 47% of the smaller tooth
+47.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+47.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+47.jpg,3,SIZE_SMALL,warning,0.3548% of the image (z -3.8)
+47.jpg,31,SIZE_SMALL,warning,0.3708% of the image (z -3.6)
+47.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+472.jpg,29,POLY_INCOMPLETE,warning,longest edge 38% of perimeter
+472.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.74 (z -3.7)
+473.jpg,5,POLY_INCOMPLETE,warning,7 vertices
+473.jpg,12,SIZE_SMALL,warning,0.2556% of the image (z -3.7)
+473.jpg,20,SIZE_SMALL,warning,0.2129% of the image (z -4.5)
+474.jpg,11,MASK_OVERLAP,warning,11 & 12: 28% of the smaller tooth
+474.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+474.jpg,28,SIZE_SMALL,warning,0.1862% of the image (z -5.2)
+479.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.5)
+48.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.69 (z -4.6)
+481.jpg,6,MASK_OVERLAP,warning,6 & 5: 34% of the smaller tooth
+482.jpg,32,SHAPE_IRREGULAR,warning,solidity 0.79 (z -23.1)
+487.jpg,1,SIZE_SMALL,warning,0.2464% of the image (z -3.7)
+487.jpg,16,SIZE_SMALL,warning,0.2159% of the image (z -4.2)
+488.jpg,31,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+488.jpg,31,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+488.jpg,31,TOOTH_REPEATED,warning,tooth number 31 used for 2 different objects
+490.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+490.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+490.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+490.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+490.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+490.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+490.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+490.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+490.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+490.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+490.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+490.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+490.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+490.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+490.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.45 outside overlaps
+490.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+490.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+490.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+490.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.66 outside overlaps
+490.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+490.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.59 (z -13.0)
+490.jpg,21,SHAPE_IRREGULAR,warning,solidity 0.77 (z -7.1)
+490.jpg,28,SHAPE_IRREGULAR,warning,solidity 0.69 (z -9.7)
+490.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.67 (z -10.3)
+490.jpg,3,SIZE_SMALL,warning,0.3258% of the image (z -4.2)
+490.jpg,14,SIZE_SMALL,warning,0.3768% of the image (z -3.5)
+490.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+490.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+490.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+490.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+490.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+490.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+490.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+490.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+490.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+490.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+490.jpg,-,TOO_MANY_TEETH,warning,41 objects
+491.jpg,19,SIZE_SMALL,warning,0.2571% of the image (z -5.4)
+500.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+501.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+501.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.53 outside overlaps
+501.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+508.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.79 (z -6.5)
+51.jpg,-,DUP_SCAN,warning,"re-export of 50.jpg (image 0.999, text strip 0.900)"
+511.jpg,27,SIZE_SMALL,warning,0.2716% of the image (z -3.6)
+511.jpg,20,SIZE_SMALL,warning,0.2464% of the image (z -3.8)
+511.jpg,19,SIZE_SMALL,warning,0.3357% of the image (z -4.1)
+518.jpg,23,POLY_INVALID,error,Self-intersection[1109 718.166666666667]
+519.jpg,12,POLY_INCOMPLETE,warning,7 vertices
+519.jpg,12,SIZE_SMALL,warning,0.1907% of the image (z -5.1)
+520.jpg,19,POLY_INVALID,error,Self-intersection[1370.86245954693 719.519417475728]
+529.jpg,16,SIZE_SMALL,warning,0.2304% of the image (z -4.0)
+53.jpg,24,POLY_INVALID,error,Ring Self-intersection[1028 583]
+531.jpg,5,MASK_OVERLAP,warning,5 & 6: 26% of the smaller tooth
+533.jpg,26,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+533.jpg,3,POLY_INCOMPLETE,warning,7 vertices
+533.jpg,26,POLY_INCOMPLETE,warning,3 vertices
+533.jpg,26,SIZE_SMALL,warning,0.0183% of the image (z -8.6)
+533.jpg,3,SIZE_SMALL,warning,0.2151% of the image (z -6.2)
+533.jpg,26,TOOTH_REPEATED,warning,tooth number 26 used for 2 different objects
+536.jpg,7,LABEL_ORDER,warning,tooth 6 and 7 are in the wrong left-right order
+536.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+536.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+537.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+537.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.74 outside overlaps
+537.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+537.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+537.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+537.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+537.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.74 outside overlaps
+537.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+537.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+537.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+537.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.23 outside overlaps
+537.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.22 outside overlaps
+537.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+537.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+537.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.76 (z -7.3)
+537.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.70 (z -9.2)
+537.jpg,6,SIZE_SMALL,warning,0.2388% of the image (z -4.2)
+537.jpg,4,SIZE_SMALL,warning,0.1836% of the image (z -5.2)
+537.jpg,21,SIZE_SMALL,warning,0.1822% of the image (z -5.3)
+537.jpg,14,SIZE_SMALL,warning,0.3734% of the image (z -3.6)
+537.jpg,3,SIZE_SMALL,warning,0.3278% of the image (z -4.2)
+537.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+537.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+537.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+537.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+537.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+537.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+537.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+537.jpg,-,TOO_MANY_TEETH,warning,36 objects
+538.jpg,20,POLY_INCOMPLETE,warning,longest edge 43% of perimeter
+539.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+539.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.76 (z -7.4)
+539.jpg,16,SIZE_SMALL,warning,0.2068% of the image (z -4.4)
+540.jpg,18,POLY_INCOMPLETE,warning,7 vertices
+540.jpg,18,SIZE_SMALL,warning,0.1823% of the image (z -7.0)
+542.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+543.jpg,12,MASK_OVERLAP,warning,12 & 13: 39% of the smaller tooth
+543.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.71 outside overlaps
+543.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.22 outside overlaps
+543.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.22 outside overlaps
+543.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+543.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.74 outside overlaps
+543.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.75 outside overlaps
+543.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+543.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+543.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+543.jpg,6,POLY_INCOMPLETE,warning,7 vertices
+543.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+543.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+543.jpg,6,POLY_INCOMPLETE,warning,3 vertices
+543.jpg,6,SIZE_SMALL,warning,0.2159% of the image (z -4.7)
+543.jpg,11,SIZE_SMALL,warning,0.2060% of the image (z -4.9)
+543.jpg,6,SIZE_SMALL,warning,0.0229% of the image (z -14.6)
+543.jpg,28,SIZE_SMALL,warning,0.2480% of the image (z -3.8)
+543.jpg,4,SIZE_SMALL,warning,0.1747% of the image (z -5.5)
+543.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+543.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 3 different objects
+543.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+543.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+543.jpg,-,TOO_MANY_TEETH,warning,37 objects
+548.jpg,5,MASK_OVERLAP,warning,5 & 6: 26% of the smaller tooth
+549.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+549.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+549.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.66 outside overlaps
+549.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.30 outside overlaps
+549.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+549.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+549.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+549.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.39 outside overlaps
+549.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.32 outside overlaps
+549.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+549.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+549.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+549.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+549.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+549.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+549.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+549.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+549.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.64 outside overlaps
+549.jpg,6,SIZE_SMALL,warning,0.2698% of the image (z -3.7)
+549.jpg,27,SIZE_SMALL,warning,0.2491% of the image (z -4.0)
+549.jpg,12,SIZE_SMALL,warning,0.2422% of the image (z -3.9)
+549.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+549.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+549.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+549.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+549.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+549.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+549.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+549.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+549.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+549.jpg,-,TOO_MANY_TEETH,warning,37 objects
+550.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+550.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+550.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+550.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+550.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.60 (z -12.6)
+550.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+550.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+550.jpg,-,TOO_MANY_TEETH,warning,33 objects
+554.jpg,7,MASK_OVERLAP,warning,7 & 8: 42% of the smaller tooth
+557.jpg,6,MASK_OVERLAP,warning,6 & 5: 35% of the smaller tooth
+558.jpg,19,SHAPE_IRREGULAR,warning,solidity 0.76 (z -3.5)
+56.jpg,29,SIZE_SMALL,warning,0.2388% of the image (z -4.0)
+561.jpg,11,MASK_DUPLICATE,error,11 & 16: IoU 0.95
+561.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+561.jpg,16,MASK_POLY_DISAGREE,warning,IoU 0.16 outside overlaps
+561.jpg,15,SIZE_SMALL,warning,0.1450% of the image (z -8.1)
+561.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+562.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+565.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+565.jpg,27,POLY_INCOMPLETE,warning,6 vertices
+565.jpg,29,POLY_INCOMPLETE,warning,7 vertices
+565.jpg,29,SIZE_SMALL,warning,0.2617% of the image (z -3.5)
+566.jpg,11,MASK_OVERLAP,warning,11 & 12: 36% of the smaller tooth
+566.jpg,12,MASK_OVERLAP,warning,12 & 13: 28% of the smaller tooth
+566.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+566.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+566.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+566.jpg,26,POLY_INCOMPLETE,warning,6 vertices
+569.jpg,13,POLY_INCOMPLETE,warning,7 vertices
+569.jpg,17,SIZE_SMALL,warning,0.2319% of the image (z -3.9)
+569.jpg,32,SIZE_SMALL,warning,0.2202% of the image (z -4.1)
+569.jpg,1,SIZE_SMALL,warning,0.2008% of the image (z -4.5)
+570.jpg,2,SIZE_SMALL,warning,0.2792% of the image (z -5.0)
+570.jpg,3,SIZE_SMALL,warning,0.2396% of the image (z -5.7)
+574.jpg,10,POLY_INCOMPLETE,warning,7 vertices
+575.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+575.jpg,22,SIZE_SMALL,warning,0.1984% of the image (z -5.0)
+576.jpg,26,POLY_INVALID,error,Self-intersection[938.293233082707 708.015037593985]
+58.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+580.jpg,19,POLY_INCOMPLETE,warning,6 vertices
+580.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+580.jpg,30,POLY_INCOMPLETE,warning,6 vertices
+580.jpg,19,SIZE_SMALL,warning,0.2930% of the image (z -4.7)
+580.jpg,30,SIZE_SMALL,warning,0.2930% of the image (z -4.7)
+583.jpg,18,SIZE_SMALL,warning,0.2914% of the image (z -4.8)
+586.jpg,-,ANN_EMPTY,warning,annotation file has no tooth objects
+587.jpg,21,MASK_OVERLAP,warning,21 & 20: 51% of the smaller tooth
+59.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.69 (z -4.6)
+592.jpg,7,MASK_OVERLAP,warning,7 & 6: 26% of the smaller tooth
+592.jpg,16,SIZE_SMALL,warning,0.1762% of the image (z -5.0)
+595.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+595.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+595.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+595.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+595.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.69 (z -9.7)
+595.jpg,16,SIZE_SMALL,warning,0.2335% of the image (z -3.9)
+595.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+595.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+598.jpg,28,SIZE_SMALL,warning,0.1988% of the image (z -4.9)
+61.jpg,1,MASK_POLY_DISAGREE,warning,IoU 0.00 outside overlaps
+61.jpg,1,POLY_ZERO_AREA,error,polygon encloses no area
+61.jpg,1,SIZE_SMALL,warning,0.0008% of the image (z -26.3)
+61.jpg,1,TOOTH_REPEATED,warning,tooth number 1 used for 2 different objects
+63.jpg,12,MASK_OVERLAP,warning,12 & 13: 30% of the smaller tooth
+64.jpg,30,SHAPE_IRREGULAR,warning,solidity 0.75 (z -3.7)
+66.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.77 outside overlaps
+66.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.19 outside overlaps
+66.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.77 outside overlaps
+66.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.21 outside overlaps
+66.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+66.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+66.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+66.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+66.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.67 outside overlaps
+66.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.27 outside overlaps
+66.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+66.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+66.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.56 outside overlaps
+66.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+66.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.38 outside overlaps
+66.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.59 outside overlaps
+66.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.75 outside overlaps
+66.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.22 outside overlaps
+66.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.69 (z -9.8)
+66.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.76 (z -7.3)
+66.jpg,6,SIZE_SMALL,warning,0.2029% of the image (z -4.9)
+66.jpg,5,SIZE_SMALL,warning,0.1863% of the image (z -5.2)
+66.jpg,28,SIZE_SMALL,warning,0.2174% of the image (z -4.4)
+66.jpg,12,SIZE_SMALL,warning,0.1995% of the image (z -4.8)
+66.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+66.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+66.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+66.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+66.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+66.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+66.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+66.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+66.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+66.jpg,-,TOO_MANY_TEETH,warning,37 objects
+68.jpg,6,MASK_OVERLAP,warning,6 & 28: 28% of the smaller tooth
+68.jpg,11,MASK_OVERLAP,warning,11 & 22: 41% of the smaller tooth
+7.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.34 outside overlaps
+7.jpg,6,MASK_POLY_DISAGREE,warning,IoU 0.63 outside overlaps
+7.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+7.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+7.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.66 outside overlaps
+7.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+7.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+7.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+7.jpg,6,TOOTH_REPEATED,warning,tooth number 6 used for 2 different objects
+7.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+7.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+7.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+72.jpg,4,MASK_OVERLAP,warning,4 & 3: 29% of the smaller tooth
+74.jpg,14,SIZE_SMALL,warning,0.3754% of the image (z -3.6)
+75.jpg,31,POLY_INVALID,error,Self-intersection[383.119402985075 649.865671641791]
+79.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+79.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+79.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+8.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+8.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+8.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.74 outside overlaps
+8.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.57 outside overlaps
+8.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+8.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+8.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+8.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+8.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.44 outside overlaps
+8.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+8.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.68 outside overlaps
+8.jpg,3,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+8.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+8.jpg,7,MASK_POLY_DISAGREE,warning,IoU 0.25 outside overlaps
+8.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.42 outside overlaps
+8.jpg,14,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+8.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.31 outside overlaps
+8.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+8.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+8.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.29 outside overlaps
+8.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+8.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.54 outside overlaps
+8.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.72 (z -8.8)
+8.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.78 (z -6.7)
+8.jpg,3,SIZE_SMALL,warning,0.3106% of the image (z -4.5)
+8.jpg,3,TOOTH_REPEATED,warning,tooth number 3 used for 2 different objects
+8.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+8.jpg,7,TOOTH_REPEATED,warning,tooth number 7 used for 2 different objects
+8.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+8.jpg,14,TOOTH_REPEATED,warning,tooth number 14 used for 2 different objects
+8.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+8.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+8.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+8.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+8.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+8.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+8.jpg,-,TOO_MANY_TEETH,warning,41 objects
+81.jpg,10,MASK_OVERLAP,warning,10 & 11: 27% of the smaller tooth
+81.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+81.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+81.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+81.jpg,-,TOO_MANY_TEETH,warning,33 objects
+82.jpg,15,POLY_INCOMPLETE,warning,7 vertices
+82.jpg,20,POLY_INCOMPLETE,warning,7 vertices
+82.jpg,15,SIZE_SMALL,warning,0.3189% of the image (z -4.3)
+83.jpg,17,POLY_INCOMPLETE,warning,7 vertices
+83.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+83.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+86.jpg,-,DUP_SCAN,warning,"re-export of 85.jpg (image 0.999, text strip 0.962)"
+86.jpg,16,POLY_INCOMPLETE,warning,7 vertices
+87.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+88.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+89.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+89.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+89.jpg,26,POLY_INCOMPLETE,warning,7 vertices
+89.jpg,27,POLY_INCOMPLETE,warning,7 vertices
+89.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+9.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+9.jpg,5,MASK_POLY_DISAGREE,warning,IoU 0.52 outside overlaps
+9.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.58 outside overlaps
+9.jpg,4,MASK_POLY_DISAGREE,warning,IoU 0.41 outside overlaps
+9.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+9.jpg,29,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+9.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.50 outside overlaps
+9.jpg,28,MASK_POLY_DISAGREE,warning,IoU 0.47 outside overlaps
+9.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.37 outside overlaps
+9.jpg,27,MASK_POLY_DISAGREE,warning,IoU 0.60 outside overlaps
+9.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.35 outside overlaps
+9.jpg,22,MASK_POLY_DISAGREE,warning,IoU 0.61 outside overlaps
+9.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.48 outside overlaps
+9.jpg,21,MASK_POLY_DISAGREE,warning,IoU 0.49 outside overlaps
+9.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.36 outside overlaps
+9.jpg,20,MASK_POLY_DISAGREE,warning,IoU 0.62 outside overlaps
+9.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.33 outside overlaps
+9.jpg,11,MASK_POLY_DISAGREE,warning,IoU 0.65 outside overlaps
+9.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.51 outside overlaps
+9.jpg,12,MASK_POLY_DISAGREE,warning,IoU 0.46 outside overlaps
+9.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.55 outside overlaps
+9.jpg,13,MASK_POLY_DISAGREE,warning,IoU 0.43 outside overlaps
+9.jpg,29,SHAPE_IRREGULAR,warning,solidity 0.66 (z -10.6)
+9.jpg,20,SHAPE_IRREGULAR,warning,solidity 0.68 (z -10.1)
+9.jpg,5,SIZE_SMALL,warning,0.2547% of the image (z -3.7)
+9.jpg,12,SIZE_SMALL,warning,0.2133% of the image (z -4.5)
+9.jpg,5,TOOTH_REPEATED,warning,tooth number 5 used for 2 different objects
+9.jpg,4,TOOTH_REPEATED,warning,tooth number 4 used for 2 different objects
+9.jpg,29,TOOTH_REPEATED,warning,tooth number 29 used for 2 different objects
+9.jpg,28,TOOTH_REPEATED,warning,tooth number 28 used for 2 different objects
+9.jpg,27,TOOTH_REPEATED,warning,tooth number 27 used for 2 different objects
+9.jpg,22,TOOTH_REPEATED,warning,tooth number 22 used for 2 different objects
+9.jpg,21,TOOTH_REPEATED,warning,tooth number 21 used for 2 different objects
+9.jpg,20,TOOTH_REPEATED,warning,tooth number 20 used for 2 different objects
+9.jpg,11,TOOTH_REPEATED,warning,tooth number 11 used for 2 different objects
+9.jpg,12,TOOTH_REPEATED,warning,tooth number 12 used for 2 different objects
+9.jpg,13,TOOTH_REPEATED,warning,tooth number 13 used for 2 different objects
+9.jpg,-,TOO_MANY_TEETH,warning,39 objects
+90.jpg,26,POLY_INCOMPLETE,warning,6 vertices
+91.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+92.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+93.jpg,-,DUP_SCAN,warning,"re-export of 92.jpg (image 1.000, text strip 1.000)"
+94.jpg,24,POLY_INCOMPLETE,warning,6 vertices
+94.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+94.jpg,27,POLY_INCOMPLETE,warning,6 vertices
+94.jpg,28,POLY_INCOMPLETE,warning,7 vertices
+95.jpg,24,POLY_INCOMPLETE,warning,5 vertices
+95.jpg,25,POLY_INCOMPLETE,warning,6 vertices
+96.jpg,23,POLY_INCOMPLETE,warning,6 vertices
+96.jpg,24,POLY_INCOMPLETE,warning,7 vertices
+96.jpg,25,POLY_INCOMPLETE,warning,7 vertices
+98.jpg,23,POLY_INCOMPLETE,warning,7 vertices
+yolo:test/300.jpg,-,ANN_EMPTY,warning,empty YOLO label file
+yolo:train/178.jpg,-,ANN_EMPTY,warning,empty YOLO label file
+yolo:train/586.jpg,-,ANN_EMPTY,warning,empty YOLO label file

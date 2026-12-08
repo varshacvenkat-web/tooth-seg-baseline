@@ -16,11 +16,17 @@ custom augmentation pipeline: a candidate for the next round.
 
 | Change | Targets | Why it should help |
 | --- | --- | --- |
-| `mosaic: 0.0` | Weakness 1 | Mosaic (on for epochs 1–40 by default) stitches four crops into one training image, so most training views show part of a jaw. Naming a tooth means counting along the full arch; without mosaic every training image shows the whole arch. Pre-registered separately as Experiment 1 (`exp1.yaml`). |
+| `fliplr: 0.0` | Weakness 1 | Ultralytics mirrors half the training images left-right but keeps their class labels, and for this task the class *is* the side: after a flip, tooth 8 sits where tooth 9 belongs and is still labelled 8. Horizontal position, the strongest cue for a tooth's number, becomes unreliable in training, leaving counting along the arch, which is exactly what fails (e.g. a whole run of lower teeth numbered one position off in 355.jpg). Without the flip, every training image keeps the true left/right layout. |
 | `imgsz: 1024` | Weaknesses 2 and 3 | At 640 px a 2,000+ px-wide panoramic is shrunk ~3.2×, so an incisor is about 20 px wide and its outline a few pixels thick. At 1,024 px each tooth has 1.6× more pixels per side, which should help small, thin teeth (detection) and outline precision (AP@75/85). Costs ~2.5× training time and slower inference. |
 
-The improved model applies both. If Experiment 1 (mosaic only) is also run, comparing improved
-vs Experiment 1 isolates the effect of the resolution change.
+The improved model applies both.
+
+### Why not mosaic (Experiment 1)
+
+The first plan targeted numbering with `mosaic: 0.0` (the full arch in every training image). Experiment 1
+tested that change alone, pre-registered and signed off, and rejected it: neighbour numbering errors were
+unchanged (123 vs 123, seed 0), mask mAP@50 fell by 0.0064 ± 0.0054, and missed teeth almost doubled (54 → 101):
+mosaic's extra variety was helping detection. So mosaic stays on, and the numbering fix moved to the flip.
 
 ## How it is compared (identical splits and evaluation)
 

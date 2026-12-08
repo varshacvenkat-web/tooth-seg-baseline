@@ -1,0 +1,4 @@
+group,seed,weights,conf,iou,mask_mAP50,mask_mAP50_95,mask_P,mask_R,mask_F1
+exp1,0,/content/drive/MyDrive/tooth_seg/runs/exp1_s0/weights/best.pt,0.001,0.7,0.9435,0.5948,0.8784,0.9085,0.8932
+exp1,1,/content/drive/MyDrive/tooth_seg/runs/exp1_s1/weights/best.pt,0.001,0.7,0.9403,0.5813,0.9102,0.8921,0.9011
+exp1,2,/content/drive/MyDrive/tooth_seg/runs/exp1_s2/weights/best.pt,0.001,0.7,0.9477,0.5862,0.9136,0.89,0.9016
