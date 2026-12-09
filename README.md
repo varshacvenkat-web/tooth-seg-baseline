@@ -122,7 +122,49 @@ settings as the baseline. Run `improvement_colab.ipynb` (or `bash reproduce.sh i
 | unseen | 20 held-out test images chosen *before* any model runs from pixels and ground truth only (crowns/implants, overlapping teeth, low quality), checked against `splits.json`; mAP, P, R, F1, per-image IoU vs the validation split, per tag; optional outside radiographs (`EXTRA_IMAGES`) | `results/improvement/unseen/` |
 | robust | Blur, noise, contrast, resolution 50% / 25%, clipped right 20% / bottom 15%; empty-prediction rate and overlapping-mask pixels; baseline vs improved | `results/improvement/robustness/` |
 
-Results: _filled in after the Colab run._
+**Results** (88-image test set, mean ± SD over seeds 0, 1, 2; all files in [`results/improvement/`](results/improvement/)):
+
+| Metric | Baseline | Improved (`fliplr: 0.0`, `imgsz: 1024`) | Per-seed deltas | Verdict |
+| --- | --- | --- | --- | --- |
+| Mask mAP@50 | 0.9503 ± 0.0018 | **0.9549 ± 0.0012** | +0.0034, +0.0048, +0.0056 | real improvement (paired t p = 0.019, d_z = 4.1) |
+| Mask mAP@50:95 | 0.5942 ± 0.0038 | **0.6159 ± 0.0180** | +0.0306, +0.0311, +0.0035 | +0.022, larger than seed noise but not significant (p = 0.14): seed 2 gained little |
+| Mask precision | 0.909 ± 0.017 | 0.913 ± 0.004 | | within seed noise |
+| Mask recall | 0.899 ± 0.008 | 0.910 ± 0.004 | | +0.011, not significant (p = 0.21) |
+| AP@75 / AP@85 (all teeth) | 0.706 / 0.185 | 0.759 / 0.214 | | sharper outlines, most for canines and molars |
+
+[`comparison.md`](results/improvement/comparison.md), [`ap_by_type.md`](results/improvement/analysis_improved/ap_by_type.md),
+[`per_image_and_pr.md`](results/improvement/analysis_improved/per_image_and_pr.md) (P 0.923, R 0.912, F1 0.917 at the locked confidence).
+
+**Segmentation quality and instance separation** ([`seg_quality.md`](results/improvement/quality/seg_quality.md)):
+
+| Problem (all test teeth, 3 seeds) | Baseline | Improved | Verdict |
+| --- | --- | --- | --- |
+| Boundary IoU (outline accuracy) | 0.403 | 0.430 | **improved** (every tooth type) |
+| Off-by-one numbering | 5.2% of teeth | 4.5% | **improved** (−13%; seed 0: 123 → 103 teeth) |
+| Teeth detected | 90.3% | 91.2% | unchanged within seed noise |
+| Crown IoU / root IoU | 0.855 / 0.785 | 0.858 / 0.788 | unchanged: roots remain the weaker part (incisor roots 0.75) |
+| Merged with a neighbour | 0.5% | 0.5% | unchanged (rare) |
+| Missed | 3.6% | 3.3% | unchanged |
+
+Improved: outline accuracy and off-by-one numbering. Still unresolved: numbering in partly toothless jaws
+(355.jpg and 412.jpg are still the two hardest images; whole runs of teeth shift by one position), root
+outlines, and missed teeth. Ten ground truth | baseline | improved comparisons, the 5 hardest test images and
+5 spread over the rest, are in [`quality/comparisons/`](results/improvement/quality/comparisons/):
+
+![Ground truth vs baseline vs improved](results/improvement/quality/comparisons/02_412.jpg)
+
+**Unseen images** ([`unseen.md`](results/improvement/unseen/unseen.md)): 20 held-out test images picked before any
+model ran (8 with crowns/implants/fillings, 6 with overlapping teeth, 12 low quality; none in train or val). Improved
+vs baseline: mAP@50:95 0.603 vs 0.587, recall 0.892 vs 0.883. Both models score slightly *higher* on these 20 than on
+the validation split (+0.013 mAP@50:95), so the tagged "hard" cases are not harder overall than validation. The one tag
+that is consistently harder is **overlapping teeth** (F1 0.80–0.83 vs 0.90 overall), and the improved model did not
+fix it. Restorations improved most (recall 0.881 → 0.918).
+
+**Robustness vs the baseline** ([`robustness.md`](results/improvement/robustness/robustness.md)): the improved model is
+**more robust to noise** (σ10: 0.224 vs 0.132 mAP@50:95; images with no tooth found 15% vs 50%) but **less robust to
+blur and low resolution** (blur σ3: −33% vs −20%; 25% resolution: −19% vs −13%). It learned finer detail at 1,024 px and
+depends more on it. Contrast and clipping barely affect either model; overlapping mask pixels before post-processing
+stay at 2–4% (0 after `predict.py`). Noise σ25 still defeats both.
 
 ## Dataset QA
 

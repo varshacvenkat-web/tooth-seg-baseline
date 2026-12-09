@@ -1,0 +1,251 @@
+{
+ "rule": "test split only; tags from pixels and ground truth only, chosen before any model ran",
+ "unseen_check": "none of the 20 images is in train (418) or val (89) in data/teeth_yolo/splits.json",
+ "sha256_12": "05451b50b21e",
+ "images": [
+  {
+   "image": "172.jpg",
+   "bright": 0.07907608695652174,
+   "sharpness": 795.3879717061986,
+   "contrast": 67.8459395576637,
+   "contact": 0.5430874147551147,
+   "n_teeth": 32,
+   "tags": [
+    "restorations",
+    "low quality"
+   ],
+   "reason": "restorations"
+  },
+  {
+   "image": "292.jpg",
+   "bright": 0.01445443143812709,
+   "sharpness": 986.4094170278742,
+   "contrast": 51.94731441468542,
+   "contact": 0.9879112168053904,
+   "n_teeth": 32,
+   "tags": [
+    "overlap"
+   ],
+   "reason": "overlap"
+  },
+  {
+   "image": "230.jpg",
+   "bright": 0.023672658862876256,
+   "sharpness": 750.2349149060648,
+   "contrast": 45.64252432805296,
+   "contact": 0.6050486458059426,
+   "n_teeth": 26,
+   "tags": [
+    "restorations",
+    "low quality"
+   ],
+   "reason": "low quality"
+  },
+  {
+   "image": "594.jpg",
+   "bright": 0.037756061872909696,
+   "sharpness": 989.4494404245862,
+   "contrast": 58.380253370022906,
+   "contact": 0.45830969937606353,
+   "n_teeth": 26,
+   "tags": [
+    "restorations"
+   ],
+   "reason": "restorations"
+  },
+  {
+   "image": "448.jpg",
+   "bright": 0.013377926421404682,
+   "sharpness": 841.9752325798219,
+   "contrast": 50.11015843479647,
+   "contact": 0.9821383005868844,
+   "n_teeth": 25,
+   "tags": [
+    "overlap",
+    "low quality"
+   ],
+   "reason": "overlap"
+  },
+  {
+   "image": "192.jpg",
+   "bright": 0.01445443143812709,
+   "sharpness": 785.1322732615188,
+   "contrast": 49.20500546468829,
+   "contact": 0.3852949558278712,
+   "n_teeth": 23,
+   "tags": [
+    "low quality"
+   ],
+   "reason": "low quality"
+  },
+  {
+   "image": "193.jpg",
+   "bright": 0.02185600303951368,
+   "sharpness": 818.6446802030732,
+   "contrast": 61.706013906523815,
+   "contact": 0.5873358517719014,
+   "n_teeth": 31,
+   "tags": [
+    "restorations",
+    "low quality"
+   ],
+   "reason": "restorations"
+  },
+  {
+   "image": "9.jpg",
+   "bright": 0.015639204545454546,
+   "sharpness": 916.74284398672,
+   "contrast": 63.884047813841676,
+   "contact": 0.9779276517473943,
+   "n_teeth": 28,
+   "tags": [
+    "overlap",
+    "low quality"
+   ],
+   "reason": "overlap"
+  },
+  {
+   "image": "464.jpg",
+   "bright": 0.010137959866220736,
+   "sharpness": 793.465903946824,
+   "contrast": 48.5262663875829,
+   "contact": 0.9034078576079878,
+   "n_teeth": 29,
+   "tags": [
+    "overlap",
+    "low quality"
+   ],
+   "reason": "low quality"
+  },
+  {
+   "image": "104.jpg",
+   "bright": 0.02109636287625418,
+   "sharpness": 959.7361614667244,
+   "contrast": 55.90166912827116,
+   "contact": 0.4941579371474617,
+   "n_teeth": 32,
+   "tags": [
+    "restorations"
+   ],
+   "reason": "restorations"
+  },
+  {
+   "image": "121.jpg",
+   "bright": 0.017857142857142856,
+   "sharpness": 860.1839990953889,
+   "contrast": 60.40884467674651,
+   "contact": 0.8845528455284553,
+   "n_teeth": 31,
+   "tags": [
+    "restorations",
+    "overlap",
+    "low quality"
+   ],
+   "reason": "overlap"
+  },
+  {
+   "image": "521.jpg",
+   "bright": 0.01545255016722408,
+   "sharpness": 796.0831193873136,
+   "contrast": 53.823264314916045,
+   "contact": 0.4202772963604853,
+   "n_teeth": 32,
+   "tags": [
+    "low quality"
+   ],
+   "reason": "low quality"
+  },
+  {
+   "image": "399.jpg",
+   "bright": 0.021070234113712373,
+   "sharpness": 971.6124228064378,
+   "contrast": 52.79081778208664,
+   "contact": 0.3808298488259891,
+   "n_teeth": 25,
+   "tags": [
+    "restorations"
+   ],
+   "reason": "restorations"
+  },
+  {
+   "image": "93.jpg",
+   "bright": 0.015389841137123746,
+   "sharpness": 986.137223129468,
+   "contrast": 51.14854359530746,
+   "contact": 0.8767353807320152,
+   "n_teeth": 29,
+   "tags": [
+    "overlap"
+   ],
+   "reason": "overlap"
+  },
+  {
+   "image": "212.jpg",
+   "bright": 0.014219272575250836,
+   "sharpness": 797.1040813737709,
+   "contrast": 50.482685924402496,
+   "contact": 0.6053943789664551,
+   "n_teeth": 29,
+   "tags": [
+    "low quality"
+   ],
+   "reason": "low quality"
+  },
+  {
+   "image": "522.jpg",
+   "bright": 0.013017349498327759,
+   "sharpness": 964.0286739043213,
+   "contrast": 51.60584659553609,
+   "contact": 0.418932527693857,
+   "n_teeth": 30,
+   "tags": [],
+   "reason": "typical"
+  },
+  {
+   "image": "295.jpg",
+   "bright": 0.010864339464882944,
+   "sharpness": 981.5118639828544,
+   "contrast": 48.47088930024411,
+   "contact": 0.4443295415374009,
+   "n_teeth": 19,
+   "tags": [
+    "low quality"
+   ],
+   "reason": "typical"
+  },
+  {
+   "image": "90.jpg",
+   "bright": 0.010184991638795987,
+   "sharpness": 800.797925376145,
+   "contrast": 48.44286960452673,
+   "contact": 0.6276255707762557,
+   "n_teeth": 28,
+   "tags": [
+    "low quality"
+   ],
+   "reason": "typical"
+  },
+  {
+   "image": "96.jpg",
+   "bright": 0.01663357023411371,
+   "sharpness": 960.2430660048152,
+   "contrast": 50.331370045480405,
+   "contact": 0.43928738865447725,
+   "n_teeth": 15,
+   "tags": [],
+   "reason": "typical"
+  },
+  {
+   "image": "469.jpg",
+   "bright": 0.017887750836120403,
+   "sharpness": 964.2272144147827,
+   "contrast": 55.954110997624966,
+   "contact": 0.520035421740093,
+   "n_teeth": 30,
+   "tags": [
+    "restorations"
+   ],
+   "reason": "typical"
+  }
+ ]
+}

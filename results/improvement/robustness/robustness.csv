@@ -1,0 +1,67 @@
+group,variant,seed_index,mask_mAP50,mask_mAP50_95
+baseline,clean,0,0.9495,0.5906
+baseline,clean,1,0.9502,0.5963
+baseline,clean,2,0.949,0.593
+baseline,blur sigma 1.5,0,0.9372,0.5697
+baseline,blur sigma 1.5,1,0.9421,0.5695
+baseline,blur sigma 1.5,2,0.9403,0.5689
+baseline,blur sigma 3,0,0.8863,0.4973
+baseline,blur sigma 3,1,0.8286,0.4585
+baseline,blur sigma 3,2,0.8639,0.4747
+baseline,noise sigma 10,0,0.235,0.1034
+baseline,noise sigma 10,1,0.3661,0.1657
+baseline,noise sigma 10,2,0.2972,0.1262
+baseline,noise sigma 25,0,0.0005,0.0
+baseline,noise sigma 25,1,0.0002,0.0
+baseline,noise sigma 25,2,0.0,0.0
+baseline,contrast 60%,0,0.9453,0.586
+baseline,contrast 60%,1,0.9505,0.5909
+baseline,contrast 60%,2,0.9523,0.5928
+baseline,contrast 30%,0,0.935,0.5605
+baseline,contrast 30%,1,0.9378,0.5727
+baseline,contrast 30%,2,0.9438,0.5741
+baseline,resolution 50%,0,0.9442,0.5803
+baseline,resolution 50%,1,0.9454,0.584
+baseline,resolution 50%,2,0.946,0.5825
+baseline,resolution 25%,0,0.9088,0.5227
+baseline,resolution 25%,1,0.9104,0.515
+baseline,resolution 25%,2,0.9036,0.5175
+baseline,clipped right 20%,0,0.9389,0.6013
+baseline,clipped right 20%,1,0.9438,0.6111
+baseline,clipped right 20%,2,0.9398,0.6017
+baseline,clipped bottom 15%,0,0.9481,0.5962
+baseline,clipped bottom 15%,1,0.9422,0.5974
+baseline,clipped bottom 15%,2,0.9434,0.59
+improved,clean,0,0.9534,0.6182
+improved,clean,1,0.9574,0.6263
+improved,clean,2,0.9538,0.5966
+improved,blur sigma 1.5,0,0.9293,0.5704
+improved,blur sigma 1.5,1,0.9451,0.5857
+improved,blur sigma 1.5,2,0.939,0.5586
+improved,blur sigma 3,0,0.7721,0.4017
+improved,blur sigma 3,1,0.807,0.4161
+improved,blur sigma 3,2,0.7843,0.4098
+improved,noise sigma 10,0,0.4589,0.2319
+improved,noise sigma 10,1,0.5596,0.2995
+improved,noise sigma 10,2,0.3124,0.1403
+improved,noise sigma 25,0,0.007,0.0023
+improved,noise sigma 25,1,0.0015,0.0007
+improved,noise sigma 25,2,0.0002,0.0
+improved,contrast 60%,0,0.955,0.6187
+improved,contrast 60%,1,0.9569,0.6216
+improved,contrast 60%,2,0.9515,0.5847
+improved,contrast 30%,0,0.9473,0.5941
+improved,contrast 30%,1,0.9431,0.5918
+improved,contrast 30%,2,0.9342,0.5551
+improved,resolution 50%,0,0.9443,0.595
+improved,resolution 50%,1,0.9501,0.6033
+improved,resolution 50%,2,0.9483,0.5754
+improved,resolution 25%,0,0.8752,0.4961
+improved,resolution 25%,1,0.9029,0.5071
+improved,resolution 25%,2,0.8775,0.4826
+improved,clipped right 20%,0,0.9415,0.6113
+improved,clipped right 20%,1,0.9481,0.6182
+improved,clipped right 20%,2,0.942,0.5958
+improved,clipped bottom 15%,0,0.9486,0.6165
+improved,clipped bottom 15%,1,0.9517,0.6253
+improved,clipped bottom 15%,2,0.9483,0.5949
